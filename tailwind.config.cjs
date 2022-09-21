@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+	content: ["./src/**/*.tsx", "index.html"],
+	theme: {
+		extend: {
+			colors: {
+				"t-blue": "#3352ff",
+				"t-purple": "#170535",
+				"t-beige": "#ded9c6",
+				"t-gray": "#a6b2b9",
+				"t-dark-gray": "#818b91",
+				"t-black": "#1a1a1a",
+				"t-white": "#fafafa",
+			},
+			boxShadow: {
+				"t-sm-gray":"0px 0px 10px -2px #818b91",
+				"t-sm-black":"0px 0px 10px -2px #1a1a1a"
+			},
+		},
+	},
+	experimental: {
+		applyComplexClasses: true,
+	},
+	plugins: [],
+};

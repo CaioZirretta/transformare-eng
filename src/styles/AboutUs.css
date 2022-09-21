@@ -1,0 +1,55 @@
+.container-title {
+	@apply text-3xl 
+	font-bold
+	w-full
+	flex
+	justify-center
+	my-6;
+}
+
+.container-subitems {
+	@apply flex
+	flex-col
+	justify-center
+	gap-8
+	md:flex-row;
+}
+
+.container-subitems-text {
+	@apply w-52 
+	bg-t-gray 
+	flex 
+	flex-col 
+	items-center 
+	py-4 
+	gap-6 
+	rounded
+	shadow-t-sm-gray
+	md:w-96
+	md:px-6;
+}
+
+.container-subitems-text h3 {
+	@apply text-xl;
+}
+.container-subitems-text div {
+	@apply px-4;
+}
+
+.container-subitems-text button {
+	@apply bg-t-black 
+	rounded 
+	px-2
+	py-1 
+	text-t-white 
+	w-44
+	md:w-full;
+}
+
+.container-subitems-image {
+	@apply bg-t-blue 
+	rounded
+	w-full
+	shadow-t-sm-black
+	md:w-36;
+}

@@ -1,0 +1,63 @@
+/* Desktop size */
+
+.header {
+	@apply 
+	bg-t-black 
+	w-full
+	mb-8
+	p-4
+	md:static
+	md:h-fit 
+	md:text-t-beige 
+	md:shadow-lg
+	md:gap-8 
+	md:flex 
+	md:flex-col 
+	md:items-center;
+}
+
+.header-img {
+	@apply w-8
+	md:w-[36rem]
+	md:h-auto;
+}
+
+.list {
+	@apply w-full 
+	h-full 
+	fixed 
+	top-0 
+	left-0 
+	flex 
+	flex-col 
+	justify-center 
+	items-center  
+	bg-t-black 
+	text-t-beige
+	md:h-16 
+	md:static 
+	md:inset-0 
+	md:gap-12  
+	md:text-lg 
+	md:bg-none 
+	md:flex-row
+	md:translate-y-0;
+}
+
+.list-element {
+	@apply my-8
+	p-2
+	border-t-beige
+	hover:border-b-2
+	md:py-1 
+	md:px-3
+	md:my-0
+	md:hover:text-xl 
+	md:transition-all 
+	md:rounded-lg 
+	md:hover:bg-t-beige 
+	md:hover:text-t-black 
+	md:hover:shadow-[0px_0px_10px_-2px_#000000]  
+	md:hover:shadow-t-beige
+	;
+}
