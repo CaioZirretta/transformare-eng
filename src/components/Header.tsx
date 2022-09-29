@@ -26,7 +26,7 @@ export function Header() {
 		<header className="header">
 			{menuListShow ? null : (
 				<div className="flex justify-between">
-					<img className="header-img" src={width > 768 ? "../../public/logo-beige.png" : "../../public/logo-mini-beige.png"} alt="" />
+					<img className="header-img" src={width > 768 ? "/logo-beige.png" : "/logo-mini-beige.png"} alt="" />
 				</div>
 			)}
 
@@ -45,22 +45,22 @@ export function Header() {
 
 			{menuListShow || width >= 768 ? (
 				<ul className={`sm:${handleTranslate()} list`}>
-					<a className="list-element" href="">
+					<a className="list-element" href="#header">
 						Home
 					</a>
-					<a className="list-element" href="">
+					<a className="list-element" href="#aboutus">
 						Quem somos
 					</a>
-					<a className="list-element" href="">
+					<a className="list-element" href="#aboutus">
 						Como fazemos
 					</a>
-					<a className="list-element" href="">
+					<a className="list-element" href="#services">
 						Serviços
 					</a>
-					<a className="list-element" href="">
+					<a className="list-element" href="#portfolio">
 						Portfólio
 					</a>
-					<a className="list-element" href="">
+					<a className="list-element" href="#contact">
 						Contato
 					</a>
 				</ul>

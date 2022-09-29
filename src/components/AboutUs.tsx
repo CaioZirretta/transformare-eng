@@ -2,10 +2,10 @@ import "./../styles/AboutUs.css";
 
 export function AboutUs() {
 	return (
-		<section className=" flex flex-col items-center justify-center bg-t-beige pb-8">
+		<section className="flex flex-col items-center justify-center bg-t-beige py-8 mb-8 gap-8">
 			<div className="w-fit">
 				<div className="container-title">
-					<h2 className="w-fit">Quem Somos</h2>
+					<h2 className="w-fit text-t-black">Quem Somos</h2>
 				</div>
 				<div className="container-subitems">
 					<div className="container-subitems-text">
@@ -21,7 +21,7 @@ export function AboutUs() {
 
 			<div className="w-fit">
 				<div className="container-title">
-					<h2 className="w-fit">Como Fazemos</h2>
+					<h2 className="w-fit text-t-black">Como Fazemos</h2>
 				</div>
 				<div className="container-subitems">
 					<div className="container-subitems-image">

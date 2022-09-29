@@ -1,0 +1,16 @@
+input {
+	@apply bg-t-black rounded pl-2 py-2;
+}
+
+form *{
+	@apply border-none;
+}
+
+.button-media{
+	@apply bg-t-black rounded-lg p-1;
+}
+
+.icon{
+	@apply hover:text-t-beige 
+	transition-colors;
+}

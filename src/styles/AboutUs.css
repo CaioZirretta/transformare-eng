@@ -4,7 +4,7 @@
 	w-full
 	flex
 	justify-center
-	my-6;
+	mb-8;
 }
 
 .container-subitems {
@@ -16,7 +16,7 @@
 }
 
 .container-subitems-text {
-	@apply w-52 
+	@apply w-72 
 	bg-t-gray 
 	flex 
 	flex-col 
@@ -30,7 +30,7 @@
 }
 
 .container-subitems-text h3 {
-	@apply text-xl;
+	@apply text-xl ;
 }
 .container-subitems-text div {
 	@apply px-4;
