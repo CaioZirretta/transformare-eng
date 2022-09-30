@@ -53,3 +53,7 @@
 	shadow-t-sm-black
 	md:w-36;
 }
+
+.scroll {
+	@apply md:mt-32;
+}

@@ -1,3 +1,4 @@
+import { Fade } from "react-awesome-reveal";
 import "./../styles/AboutUs.css";
 
 export function AboutUs() {
@@ -14,7 +15,7 @@ export function AboutUs() {
 						<button>Botão</button>
 					</div>
 					<div className="container-subitems-image">
-						sdadsdsa <img src="" alt="" />
+						<img src="https://guiadoestudante.abril.com.br/wp-content/uploads/sites/4/2016/12/engenharia-civil-obras-1024x683.jpg" alt="" />
 					</div>
 				</div>
 			</div>
@@ -24,15 +25,16 @@ export function AboutUs() {
 					<h2 className="w-fit text-t-black">Como Fazemos</h2>
 				</div>
 				<div className="container-subitems">
-					<div className="container-subitems-image">
-						{/* <img src="" alt="" /> */}
-						adsasdsdaadsa
-					</div>
-					<div className="container-subitems-text">
-						<h3>Subtítulo</h3>
-						<div>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam, odit. Facilis repellendus sit libero ut!</div>
-						<button>Botão</button>
-					</div>
+					<Fade direction="left" className="container-subitems-image">
+						<img src="https://guiadoestudante.abril.com.br/wp-content/uploads/sites/4/2016/12/engenharia-civil-obras-1024x683.jpg" alt="" />
+					</Fade>
+					<Fade direction="right">
+						<div className="container-subitems-text">
+							<h3>Subtítulo</h3>
+							<div>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam, odit. Facilis repellendus sit libero ut!</div>
+							<button>Botão</button>
+						</div>
+					</Fade>
 				</div>
 			</div>
 		</section>

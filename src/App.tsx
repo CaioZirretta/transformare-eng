@@ -1,3 +1,4 @@
+import { CaretUp } from "phosphor-react";
 import { AboutUs } from "./components/AboutUs";
 import { Contact } from "./components/Contact";
 import { Header } from "./components/Header";
@@ -23,6 +24,9 @@ function App() {
 			<div id="contact">
 				<Contact></Contact>
 			</div>
+			{window.innerWidth > 768 ? <a href="#" className="home-button rounded-full p-2 fixed bottom-6 right-6 text-t-beige bg-t-black z-50 opacity-0 transition-opacity">
+				<CaretUp size={36}></CaretUp>
+			</a> : null}
 		</>
 	);
 }

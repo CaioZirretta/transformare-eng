@@ -9,3 +9,7 @@ html{
 section, footer{
 	@apply shadow-t-sm-beige;
 }
+
+.show{
+	@apply opacity-100;
+}

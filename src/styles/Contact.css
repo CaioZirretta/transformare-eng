@@ -1,5 +1,5 @@
-input {
-	@apply bg-t-black rounded pl-2 py-2;
+.input {
+	@apply bg-t-black rounded py-1 pl-2;
 }
 
 form *{
@@ -7,10 +7,5 @@ form *{
 }
 
 .button-media{
-	@apply bg-t-black rounded-lg p-1;
-}
-
-.icon{
-	@apply hover:text-t-beige 
-	transition-colors;
+	@apply rounded-lg p-1 hover:bg-t-black transition-all hover:shadow-t-sm-black hover:text-t-beige; 
 }

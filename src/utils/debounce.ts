@@ -1,9 +1,13 @@
-export function debounce(func, timeout = 300) {
-	let timer;
-	return (...args) => {
-		clearTimeout(timer);
-		timer = setTimeout(() => {
-			func.apply(this, args);
-		}, timeout);
+export function debounce(func: Function, timeout = 300){
+	let timer: number | undefined;
+	return (...args: any[]) => {
+	  if (!timer) {
+		func.apply(this, args);
+	  }
+	  clearTimeout(timer);
+	  timer = setTimeout(() => {
+		timer = undefined;
+	  }, timeout);
 	};
-}
+  }
+  
