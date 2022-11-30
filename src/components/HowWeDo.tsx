@@ -1,0 +1,28 @@
+import "../styles/HowWeDo.css";
+import { TextContainer } from "./shared/TextContainer";
+
+export function HowWeDo() {
+	function ourServices(){
+		return;
+	}
+
+	return (
+		<section className="flex flex-col items-center justify-center px-8 my-16">
+			<div className="container-title-howwedo">
+				<h2 className="text-t-black">Como fazemos</h2>
+			</div>
+			
+			<div className="flex flex-col md:flex-row md:w-[66%]">
+				<TextContainer
+					title="Título"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+					background="t-white"
+					buttonAction={ourServices}
+					buttonTitle="Nossos Serviços"
+					buttonStyle="blue"
+				></TextContainer>
+				<img src="https://guiadoestudante.abril.com.br/wp-content/uploads/sites/4/2016/12/engenharia-civil-obras-1024x683.jpg" alt="" />
+			</div>
+		</section>
+	);
+}

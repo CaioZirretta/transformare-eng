@@ -6,10 +6,11 @@ html{
 	scroll-behavior: smooth;
 }
 
-section, footer{
-	@apply shadow-t-sm-beige;
-}
-
 .show{
 	@apply opacity-100;
+}
+
+body {
+	@apply mt-[7rem]
+	md:mt-10;
 }

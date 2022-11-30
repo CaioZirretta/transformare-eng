@@ -1,0 +1,8 @@
+.container-title-howwedo {
+	@apply text-4xl 
+	font-bold
+	w-full
+	flex
+	mb-0
+	px-8;
+}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import "../styles/Header.css";
-import { CaretDown } from "phosphor-react";
+import { CaretDown, ListDashes } from "phosphor-react";
 import { debounce } from "../utils/debounce";
 
 export function Header() {
@@ -35,33 +35,33 @@ export function Header() {
 	});
 
 	function handleScroll() {
-		const scroll = window.scrollY;
-		const header = document.querySelector("#header")!;
-		const logo = document.querySelector(".logo")!;
-		const aboutUs = document.querySelector("#aboutus")!;
-		const homeButton = document.querySelector(".home-button")!;
+		// const scroll = window.scrollY;
+		// const header = document.querySelector("#header")!;
+		// const logo = document.querySelector(".logo")!;
+		// const aboutUs = document.querySelector("#aboutus")!;
+		// const homeButton = document.querySelector(".home-button")!;
 
-		if (width > 768) {
-			if (scroll >= 106) {
-				header.classList.add("sticky");
-				logo.classList.add("hidden");
-				aboutUs.classList.add("scroll");
-				homeButton.classList.add("show");
-			} else {
-				header.classList.remove("sticky");
-				logo.classList.remove("hidden");
-				aboutUs.classList.remove("scroll");
-				homeButton.classList.remove("show");
-			}
-		} else {
-			if (scroll >= 0) {
-				header.classList.add("sticky");
-				aboutUs.classList.add("scroll");
-			} else {
-				header.classList.remove("sticky");
-				aboutUs.classList.remove("scroll");
-			}
-		}
+		// if (width > 768) {
+		// 	if (scroll >= 106) {
+		// 		header.classList.add("sticky");
+		// 		logo.classList.add("hidden");
+		// 		aboutUs.classList.add("scroll");
+		// 		homeButton.classList.add("show");
+		// 	} else {
+		// 		header.classList.remove("sticky");
+		// 		logo.classList.remove("hidden");
+		// 		aboutUs.classList.remove("scroll");
+		// 		homeButton.classList.remove("show");
+		// 	}
+		// } else {
+		// 	if (scroll >= 0) {
+		// 		header.classList.add("sticky");
+		// 		aboutUs.classList.add("scroll");
+		// 	} else {
+		// 		header.classList.remove("sticky");
+		// 		aboutUs.classList.remove("scroll");
+		// 	}
+		// }
 	}
 
 	function handleMenuList() {
@@ -80,45 +80,51 @@ export function Header() {
 	}
 
 	return (
-		<header id="header" className="header">
-			{menuListShow ? null : (
-				<a className="logo flex justify-between" href="#">
-					<img className="header-img" src={width > 768 ? "/logo-beige.png" : "/logo-mini-beige.png"} alt="" />
-				</a>
-			)}
+		<>
+			<div className="header-top-text">
+				<h2>Olá, solicite seu orçamento!</h2>
+			</div>
 
-			<button
-				onClick={() => {
-					handleMenuList();
-				}}
-				type="button"
-				className={`bg-t-black p-2 fixed top-4 right-2 text-t-beige z-20 rounded-lg hover:bg-t-beige hover:text-t-black transition-all md:hidden
+			<header id="header" className="header">
+				{menuListShow ? null : (
+					<a className="flex justify-evenly" href="#">
+						<img className="header-img" src={width > 768 ? "/logo-white.png" : "/logo-mini-white.png"} alt="" />
+					</a>
+				)}
+
+				<button
+					onClick={() => {
+						handleMenuList();
+					}}
+					type="button"
+					className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all md:hidden
 				${menuListShow ? "" : "rotate-180"}`}
-			>
-				<CaretDown size={24}></CaretDown>
-			</button>
+				>
+					{menuListShow ? <CaretDown size={24}></CaretDown> : <ListDashes size={24}></ListDashes>}
+				</button>
 
-			{/* Ajeitar animação de translate */}
+				{/* Ajeitar animação de translate */}
 
-			{menuListShow || width >= 768 ? (
-				<ul className={`sm:${handleTranslate()} list z-10`}>
-					<a className="list-element" href="#aboutus" onClick={handleMenuList}>
-						Quem somos
-					</a>
-					<a className="list-element" href="#aboutus" onClick={handleMenuList}>
-						Como fazemos
-					</a>
-					<a className="list-element" href="#services" onClick={handleMenuList}>
-						Serviços
-					</a>
-					<a className="list-element" href="#portfolio" onClick={handleMenuList}>
-						Portfólio
-					</a>
-					<a className="list-element" href="#contact" onClick={handleMenuList}>
-						Contato
-					</a>
-				</ul>
-			) : null}
-		</header>
+				{menuListShow || width >= 768 ? (
+					<ul className={`sm:${handleTranslate()} list z-10`}>
+						<a className="list-element" href="#aboutus" onClick={handleMenuList}>
+							Quem somos
+						</a>
+						<a className="list-element" href="#aboutus" onClick={handleMenuList}>
+							Como fazemos
+						</a>
+						<a className="list-element" href="#services" onClick={handleMenuList}>
+							Serviços
+						</a>
+						<a className="list-element" href="#portfolio" onClick={handleMenuList}>
+							Portfólio
+						</a>
+						<a className="list-element" href="#contact" onClick={handleMenuList}>
+							Contato
+						</a>
+					</ul>
+				) : null}
+			</header>
+		</>
 	);
 }

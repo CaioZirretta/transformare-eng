@@ -5,6 +5,7 @@ module.exports = {
 		extend: {
 			colors: {
 				"t-blue": "#3352ff",
+				"t-dark-purple": "#170535",
 				"t-purple": "#170535",
 				"t-beige": "#ded9c6",
 				"t-gray": "#a6b2b9",

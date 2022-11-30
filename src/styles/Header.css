@@ -1,17 +1,36 @@
+.header-top-text{
+	@apply
+	fixed
+	top-0
+	left-0
+	w-full
+	flex
+	justify-center
+	items-center
+	bg-t-dark-purple
+	text-t-white
+	z-20
+	h-10
+}
+
 .header {
-	@apply bg-t-black 
+	@apply bg-t-blue 
 	w-full
 	mb-8
 	p-4
+	fixed
+	top-10
+	left-0
 	md:static
 	md:h-fit 
-	md:text-t-beige 
+	md:text-t-white 
 	md:shadow-lg
 	md:gap-8 
 	md:flex 
 	md:flex-col 
 	md:items-center;
 }
+
 
 .header-img {
 	@apply w-8
@@ -29,8 +48,8 @@
 	flex-col 
 	justify-center 
 	items-center  
-	bg-t-black 
-	text-t-beige
+	bg-t-blue 
+	text-t-white
 	md:h-16 
 	md:static 
 	md:inset-0 
@@ -43,10 +62,9 @@
 
 .list-element {
 	@apply my-8
-	p-2
 	border-b-2
-	border-t-black
-	hover:border-t-beige
+	border-t-blue
+	hover:border-t-white
 	transition-all
 	text-3xl
 	md:text-lg
