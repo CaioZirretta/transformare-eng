@@ -1,0 +1,63 @@
+.swiper {
+	@apply w-full;
+}
+
+.image-swiper {
+}
+
+.image-swiper .swiper-button-next,
+.image-swiper .swiper-button-prev {
+	@apply text-t-white font-bold;
+}
+
+.image-swiper .swiper-slide img {
+	@apply 
+	block 
+	w-[100%] 
+	h-[100%] 
+	object-cover;
+}
+
+.testimonial-swiper {
+	@apply h-[34rem] overflow-y-visible;
+}
+
+.testimonial-swiper .swiper-button-next,
+.testimonial-swiper .swiper-button-prev {
+	@apply
+	top-[93.5%]
+	text-t-white
+	bg-t-yellow
+	scale-75
+	rounded-full 
+	text-sm
+	p-2
+	h-12
+	w-12
+	invert
+	bg-cover
+	bg-origin-content
+	bg-no-repeat;
+}
+
+.testimonial-swiper .swiper-button-next {
+	@apply 
+	bg-arrow-right
+	right-11;	
+}
+
+.testimonial-swiper .swiper-button-prev {
+	@apply 
+	bg-arrow-left
+	left-11;
+}
+
+.testimonial-swiper .swiper-button-next::after,
+.testimonial-swiper .swiper-button-prev::after {
+	@apply content-none ;
+}
+
+.testimonial-swiper .swiper-button-next::before,
+.testimonial-swiper .swiper-button-prev::before {
+	@apply bg-t-dark-gray w-48 h-48 relative;
+}

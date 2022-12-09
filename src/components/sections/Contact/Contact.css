@@ -1,0 +1,22 @@
+.input {
+	@apply 
+	border-t-dark-purple
+	border-2
+	p-4;
+}
+
+.input::placeholder {
+	@apply text-t-dark-purple opacity-40;
+}
+
+.button-media{
+	@apply 
+	rounded-full 
+	bg-t-blue
+	text-t-white
+	p-2
+	transition-all 
+	hover:bg-t-black 
+	hover:shadow-t-sm-black 
+	hover:text-t-beige; 
+}

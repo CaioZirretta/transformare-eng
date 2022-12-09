@@ -1,6 +1,6 @@
-import { Header } from "./components/Header";
-import { Home } from "./pages/Home";
-import { HomeButton } from "./components/HomeButton";
+import { Header } from "./components/header/Header";
+import { Home } from "./components/Home";
+import { HomeButton } from "./components/shared/HomeButton";
 import "./styles/main.css";
 
 function App() {

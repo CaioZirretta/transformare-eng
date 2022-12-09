@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import "../styles/Header.css";
+import "./Header.css";
 import { CaretDown, ListDashes } from "phosphor-react";
-import { debounce } from "../utils/debounce";
+import { debounce } from "../../utils/debounce";
 
 export function Header() {
 	const [width, setWidth] = useState<Number>(window.innerWidth);
@@ -81,11 +81,11 @@ export function Header() {
 
 	return (
 		<>
-			<div className="header-top-text">
+			<div className="header-top-text z-50">
 				<h2>Olá, solicite seu orçamento!</h2>
 			</div>
 
-			<header id="header" className="header">
+			<header id="header" className="header z-50">
 				{menuListShow ? null : (
 					<a className="flex justify-evenly" href="#">
 						<img className="header-img" src={width > 768 ? "/logo-white.png" : "/logo-mini-white.png"} alt="" />
@@ -107,14 +107,14 @@ export function Header() {
 
 				{menuListShow || width >= 768 ? (
 					<ul className={`sm:${handleTranslate()} list z-10`}>
-						<a className="list-element" href="#aboutus" onClick={handleMenuList}>
-							Quem somos
+						<a className="list-element" href="#" onClick={handleMenuList}>
+							Home
 						</a>
 						<a className="list-element" href="#aboutus" onClick={handleMenuList}>
+							A Transformare
+						</a>
+						<a className="list-element" href="#howwedo" onClick={handleMenuList}>
 							Como fazemos
-						</a>
-						<a className="list-element" href="#services" onClick={handleMenuList}>
-							Serviços
 						</a>
 						<a className="list-element" href="#portfolio" onClick={handleMenuList}>
 							Portfólio

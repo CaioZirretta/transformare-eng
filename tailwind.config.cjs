@@ -12,12 +12,17 @@ module.exports = {
 				"t-dark-gray": "#818b91",
 				"t-black": "#1a1a1a",
 				"t-white": "#fafafa",
+				"t-yellow": "#ccad00",
 			},
 			boxShadow: {
-				"t-sm-gray":"0px 0px 10px -2px #818b91",
-				"t-sm-black":"0px 0px 10px -2px #1a1a1a",
-				"t-sm-beige":"0px 0px 10px -2px #ded9c6",
-				"t-md-beige":"0px 0px 10px -2px #ded9c6"
+				"t-sm-gray": "0px 0px 10px -2px #818b91",
+				"t-sm-black": "0px 0px 10px -2px #1a1a1a",
+				"t-sm-beige": "0px 0px 10px -2px #ded9c6",
+				"t-md-beige": "0px 0px 10px -2px #ded9c6",
+			},
+			backgroundImage: {
+				'arrow-left': 'url("./src/assets/swiper/arrow-left.svg")',
+				'arrow-right': 'url("./src/assets/swiper/arrow-right.svg")',
 			},
 		},
 	},
