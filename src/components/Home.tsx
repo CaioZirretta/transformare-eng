@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { AboutUs } from "./sections/AboutUs/AboutUs";
 import { Contact } from "./sections/Contact/Contact";
 import { Intro } from "./sections/Intro/Intro";
@@ -28,9 +27,9 @@ export function Home() {
 
 	return (
 		<>
-			<Intro></Intro>
+			{/* <Intro></Intro>
 			<AboutUs></AboutUs>
-			<HowWeDo></HowWeDo>
+			<HowWeDo></HowWeDo> */}
 			<Portfolio></Portfolio>
 
 			<Divider color="t-blue"></Divider>

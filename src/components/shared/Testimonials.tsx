@@ -1,4 +1,4 @@
-interface TestimonialProps {
+export interface TestimonialProps {
 	imageSource: string;
 	title: string;
 	description: string;
