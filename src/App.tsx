@@ -1,10 +1,10 @@
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import { Header } from "./components/layout/header/Header";
 import { HomeButton } from "./components/layout/HomeButton";
-import { AboutUs } from "./components/pages/AboutUs";
-import { Contact } from "./components/pages/Contact";
-import { Home } from "./components/pages/Home";
-import { Portfolio } from "./components/pages/Portfolio";
+import { AboutUs } from "./pages/AboutUs";
+import { Contact } from "./pages/Contact";
+import { Home } from "./pages/Home";
+import { Portfolio } from "./pages/Portfolio";
 import "./styles/main.css";
 
 function App() {

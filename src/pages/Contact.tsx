@@ -1,4 +1,4 @@
-import { ContactSection } from "../sections/Contact/ContactSection";
+import { ContactSection } from "../components/sections/Contact/ContactSection";
 
 export function Contact() {
 	return (
