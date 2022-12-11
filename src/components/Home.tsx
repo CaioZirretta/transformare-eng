@@ -3,7 +3,7 @@ import { Contact } from "./sections/Contact/Contact";
 import { Intro } from "./sections/Intro/Intro";
 import { Portfolio } from "./sections/Portfolio/Portfolio";
 import { HowWeDo } from "./sections/HowWeDo/HowWeDo";
-import { Divider } from "./shared/Divider";
+import { Divider } from "./layout/Divider";
 
 export function Home() {
 	// const [page, setPage] = useState<string>("");
@@ -27,9 +27,9 @@ export function Home() {
 
 	return (
 		<>
-			{/* <Intro></Intro>
+			<Intro></Intro>
 			<AboutUs></AboutUs>
-			<HowWeDo></HowWeDo> */}
+			<HowWeDo></HowWeDo>
 			<Portfolio></Portfolio>
 
 			<Divider color="t-blue"></Divider>

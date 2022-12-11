@@ -1,5 +1,5 @@
 import "./HowWeDo.css";
-import { TextContainer } from "../../shared/TextContainer";
+import { TextContainer } from "../../layout/TextContainer";
 
 export function HowWeDo() {
 	function ourServices(){

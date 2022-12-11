@@ -1,4 +1,4 @@
-import { TextContainer } from "../../shared/TextContainer";
+import { TextContainer } from "../../layout/TextContainer";
 import "./AboutUs.css";
 
 export function AboutUs() {

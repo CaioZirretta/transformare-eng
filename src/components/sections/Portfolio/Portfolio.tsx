@@ -1,6 +1,6 @@
 import { Navigation, FreeMode } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Testimonial, TestimonialProps } from "../../shared/Testimonials";
+import { Testimonial, TestimonialProps } from "../../layout/Testimonials";
 import carrousselImages from "../../../assets/swiper/CarrousselImages";
 
 import "./Portfolio.css";

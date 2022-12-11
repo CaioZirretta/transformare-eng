@@ -3,6 +3,7 @@
 }
 
 .image-swiper {
+	@apply h-60;
 }
 
 .image-swiper .swiper-button-next,
