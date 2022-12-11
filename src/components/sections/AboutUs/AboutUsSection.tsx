@@ -1,9 +1,9 @@
+import { Link } from "react-router-dom";
 import { TextContainer } from "../../layout/TextContainer";
-import "./AboutUs.css";
+import "./AboutUsSection.css";
 
-export function AboutUs() {
+export function AboutUsSection() {
 	function KnowMore() {
-		return;
 	}
 
 	return (
@@ -35,8 +35,9 @@ export function AboutUs() {
 						title="Título"
 						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
 						textColor="t-white"
-						backgroundColor="t-dark-purple"
-						buttonAction={KnowMore}
+						backgroundColor="t-blue"
+						buttonAction="redirect"
+						redirectUrl="/aboutus"
 						buttonTitle="Saiba mais"
 					></TextContainer>
 				</div>

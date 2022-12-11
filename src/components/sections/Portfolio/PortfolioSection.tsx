@@ -3,14 +3,14 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Testimonial, TestimonialProps } from "../../layout/Testimonials";
 import carrousselImages from "../../../assets/swiper/CarrousselImages";
 
-import "./Portfolio.css";
+import "./PortfolioSection.css";
 
 import "swiper/css";
 import "swiper/css/free-mode";
 import "swiper/css/navigation";
 import "swiper/css/thumbs";
 
-export function Portfolio() {
+export function PortfolioSection() {
 	const testimonials: TestimonialProps[] = [
 		{
 			imageSource: "https://swiperjs.com/demos/images/nature-1.jpg",

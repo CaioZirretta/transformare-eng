@@ -1,13 +1,19 @@
-import "./Contact.css";
+import "./ContactSection.css";
 
 import { InstagramLogo, LinkedinLogo, WhatsappLogo } from "phosphor-react";
 import { FormEvent, useState } from "react";
 
-export function Contact() {
+interface ContactSectionProps {
+	title?: boolean;
+}
+
+export function ContactSection({ title }: ContactSectionProps) {
 	const [mediaName, setMediaName] = useState<string>("");
 
 	const [formMail, setFormMail] = useState<string>("321");
 	const [formPhone, setFormPhone] = useState<string>("123");
+
+	title = title ? title : false;
 
 	function handleMediaName(media?: string) {
 		media ? setMediaName(media) : setMediaName("");
@@ -18,9 +24,12 @@ export function Contact() {
 	return (
 		<footer id="contact" className="bg-t-white py-8 px-8 flex justify-around overflow-y-hidden">
 			<div className="flex flex-col items-center gap-8 w-full md:flex-row md:w-[66%]">
-				<h2 className="text-2xl font-bold text-t-black self-start">
-					Dúvidas <br />e Orçamentos
-				</h2>
+				{title ? (
+					<h2 className="text-2xl font-bold text-t-black self-start">
+						Dúvidas <br />e Orçamentos
+					</h2>
+				): null}
+
 				<form action="submit" className="h-full w-full flex flex-col text-t-black">
 					<input className="input" placeholder="Nome" />
 					<input className="input -mt-1" placeholder="Sobrenome" />
@@ -95,7 +104,7 @@ export function Contact() {
 						</div>
 					</div>
 				</div>
-				
+
 				<span className="w-fit text-t-dark-purple font-bold text-sm">© 2022 Todos os direitos reservados Transformare.</span>
 			</div>
 		</footer>

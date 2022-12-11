@@ -1,15 +1,20 @@
+import { Link } from "react-router-dom";
+
 interface TextContainerProps {
 	title: string;
 	description: string;
 	textColor: string;
 	backgroundColor: string;
-	buttonAction?: () => void;
+	buttonAction?: "redirect";
+	redirectUrl?: string;
 	buttonTitle?: string;
 	buttonColor?: "blue" | "transparent";
 }
 
-export function TextContainer({ title, description, textColor, backgroundColor, buttonAction, buttonTitle, buttonColor }: TextContainerProps) {
+export function TextContainer({ title, description, textColor, backgroundColor, buttonAction, redirectUrl, buttonTitle, buttonColor }: TextContainerProps) {
 	const buttonStyle = buttonColor ? getButtonStyle(buttonColor) : getButtonStyle("transparent");
+
+	redirectUrl = buttonAction ? redirectUrl : "/";
 
 	function getButtonStyle(style: string) {
 		switch (style) {
@@ -26,9 +31,9 @@ export function TextContainer({ title, description, textColor, backgroundColor, 
 			<span>{description}</span>
 
 			{buttonAction ? (
-				<button onClick={buttonAction} className={`border-2 px-4 py-2 w-fit ${buttonStyle} font-bold text-xl mt-4 md:w-full;`}>
-					{buttonTitle}
-				</button>
+				<Link to={redirectUrl!}>
+					<button className={`border-2 px-4 py-2 w-fit ${buttonStyle} font-bold text-xl mt-4 md:w-full;`}>{buttonTitle}</button>
+				</Link>
 			) : null}
 		</div>
 	);

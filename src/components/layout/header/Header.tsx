@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./Header.css";
 import { CaretDown, ListDashes } from "phosphor-react";
-import { debounce } from "../../utils/debounce";
+import { debounce } from "../../../utils/debounce";
 
 export function Header() {
 	const [width, setWidth] = useState<Number>(window.innerWidth);

@@ -1,7 +1,7 @@
-import "./HowWeDo.css";
+import "./HowWeDoSection.css";
 import { TextContainer } from "../../layout/TextContainer";
 
-export function HowWeDo() {
+export function HowWeDoSection() {
 	function ourServices(){
 		return;
 	}
