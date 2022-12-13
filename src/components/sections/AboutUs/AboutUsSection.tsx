@@ -1,11 +1,7 @@
-import { Link } from "react-router-dom";
 import { TextContainer } from "../../layout/TextContainer";
 import "./AboutUsSection.css";
 
 export function AboutUsSection() {
-	function KnowMore() {
-	}
-
 	return (
 		<section id="aboutus" className="flex flex-col items-center justify-center px-8 w-fit">
 			<div className="w-fit">
@@ -18,8 +14,7 @@ export function AboutUsSection() {
 						title="Título"
 						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for
 							previewing layouts."
-						textColor="t-white"
-						backgroundColor="t-blue"
+							style="blue"
 					></TextContainer>
 
 					<div className="container-subitems-image">
@@ -34,8 +29,7 @@ export function AboutUsSection() {
 					<TextContainer
 						title="Título"
 						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
-						textColor="t-white"
-						backgroundColor="t-blue"
+						style="purple"
 						buttonAction="redirect"
 						redirectUrl="/aboutus"
 						buttonTitle="Saiba mais"

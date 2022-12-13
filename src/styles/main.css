@@ -11,7 +11,7 @@ html{
 }
 
 body {
-	@apply mt-[7rem]
+	@apply mt-36
 	md:mt-10
 	overflow-x-hidden;
 }

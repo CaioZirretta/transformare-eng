@@ -14,6 +14,7 @@ module.exports = {
 				"t-black": "#1a1a1a",
 				"t-white": "#fafafa",
 				"t-yellow": "#ccad00",
+				"t-lime": "#e8faca"
 			},
 			boxShadow: {
 				"t-sm-gray": "0px 0px 10px -2px #818b91",

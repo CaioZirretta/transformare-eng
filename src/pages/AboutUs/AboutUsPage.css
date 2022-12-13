@@ -1,0 +1,6 @@
+.aboutus-image {
+	@apply
+	h-80
+	w-full
+	object-cover;
+}

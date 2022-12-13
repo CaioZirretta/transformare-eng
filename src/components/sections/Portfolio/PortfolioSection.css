@@ -14,8 +14,8 @@
 .image-swiper .swiper-slide img {
 	@apply 
 	block 
-	w-[100%] 
-	h-[100%] 
+	w-full 
+	h-full 
 	object-cover;
 }
 

@@ -33,7 +33,8 @@
 
 
 .header-img {
-	@apply w-8
+	@apply h-14
+	my-2
 	md:w-[36rem]
 	md:h-auto;
 }

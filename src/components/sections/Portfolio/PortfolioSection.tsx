@@ -49,7 +49,7 @@ export function PortfolioSection() {
 			<Swiper loop lazy autoplay navigation spaceBetween={10} modules={[FreeMode, Navigation]} className="testimonial-swiper">
 				{testimonials.map((item, index) => {
 					return (
-						<SwiperSlide>
+						<SwiperSlide key={index}>
 							<Testimonial imageSource={item.imageSource} title={item.title} description={item.description} />
 						</SwiperSlide>
 					);

@@ -1,0 +1,66 @@
+.project-swiper {
+	@apply h-60;
+}
+
+.project-swiper .swiper-slide img {
+	@apply block 
+	w-[100%] 
+	h-[100%] 
+	object-cover;
+}
+
+.project-swiper .swiper-button-next,
+.project-swiper .swiper-button-prev {
+	@apply 
+	text-t-white
+	bg-t-lime
+	scale-75
+	rounded-full 
+	text-sm
+	p-2
+	h-12
+	w-12
+	invert
+	bg-cover
+	bg-origin-content
+	bg-no-repeat;
+}
+
+
+.project-swiper .swiper-button-next {
+	@apply 
+	bg-arrow-right
+	right-2
+	transition-transform;
+}
+
+.project-swiper .swiper-button-next:hover {
+	@apply 
+	transition-transform
+	translate-x-2 ;
+}
+
+
+.project-swiper .swiper-button-prev {
+	@apply 
+	bg-arrow-left
+	transition-transform
+	left-2;
+}
+
+.project-swiper .swiper-button-prev:hover {
+	@apply 
+	transition-transform
+	-translate-x-2;
+}
+
+
+.project-swiper .swiper-button-next::after,
+.project-swiper .swiper-button-prev::after {
+	@apply content-none ;
+}
+
+.project-swiper .swiper-button-next::before,
+.project-swiper .swiper-button-prev::before {
+	@apply bg-t-dark-gray w-48 h-48;
+}
