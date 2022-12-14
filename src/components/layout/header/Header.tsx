@@ -2,8 +2,7 @@ import { CaretUp, List } from "phosphor-react";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { debounce } from "../../../utils/debounce";
-import LogoMiniWhite from "./../../../assets/visual-identity/logo-mini-white.png";
-import LogoWhite from "./../../../assets/visual-identity/logo-white.png";
+import LogoMiniWhite from "/identity/logo-mini-white.png";
 import "./Header.css";
 
 export function Header() {
@@ -11,14 +10,12 @@ export function Header() {
 	const [menuListShow, setMenuListShow] = useState<boolean>(false);
 
 	useEffect(() => {
-		//  * checar debounce
 		window.addEventListener("resize", () => {
-			debounce(() => setWidth(window.innerWidth), 4);
+			setWidth(window.innerWidth);
 		});
 		return () => {
-			// * checar debounce
 			window.removeEventListener("resize", () => {
-				debounce(() => setWidth(window.innerWidth));
+				setWidth(window.innerWidth);
 			});
 		};
 	});
@@ -26,57 +23,42 @@ export function Header() {
 	useEffect(() => {
 		window.addEventListener(
 			"scroll",
-			debounce(() => handleScroll(), 4)
+			debounce(() => handleScroll(), 3)
 		);
 
 		return () => {
 			window.removeEventListener(
 				"scroll",
-				debounce(() => handleScroll(), 4)
+				debounce(() => handleScroll(), 3)
 			);
 		};
 	});
 
 	function handleScroll() {
 		// const scroll = window.scrollY;
-		// const header = document.querySelector("#header")!;
-		// const logo = document.querySelector(".logo")!;
-		// const aboutUs = document.querySelector("#aboutus")!;
-		// const homeButton = document.querySelector(".home-button")!;
-		// if (width > 768) {
+		// const homeButton = document.querySelector(".home-button");
+		// const header = document.querySelector("#header");
+		// if (width > 720) {
+		// 	header!.classList.add("fixed");
 		// 	if (scroll >= 106) {
-		// 		header.classList.add("sticky");
-		// 		logo.classList.add("hidden");
-		// 		aboutUs.classList.add("scroll");
-		// 		homeButton.classList.add("show");
+		// 		homeButton!.classList.add("show");
 		// 	} else {
-		// 		header.classList.remove("sticky");
-		// 		logo.classList.remove("hidden");
-		// 		aboutUs.classList.remove("scroll");
-		// 		homeButton.classList.remove("show");
-		// 	}
-		// } else {
-		// 	if (scroll >= 0) {
-		// 		header.classList.add("sticky");
-		// 		aboutUs.classList.add("scroll");
-		// 	} else {
-		// 		header.classList.remove("sticky");
-		// 		aboutUs.classList.remove("scroll");
+		// 		homeButton!.classList.remove("show");
 		// 	}
 		// }
 	}
 
-	function handleMenuList() {
+	function showMenuList() {
 		setMenuListShow(!menuListShow);
 		lockScroll();
 	}
 
 	function handleTranslate() {
-		width < 768 ? (menuListShow ? "-translate-y-0" : "-translate-y-full") : null;
+		width < 720 ? (menuListShow ? "-translate-y-0" : "-translate-y-full") : null;
 	}
 
 	function lockScroll() {
-		if (width < 768) {
+		if (width < 720) {
 			document.body.style.overflow ? (document.body.style.overflow = "") : (document.body.style.overflow = "hidden");
 		}
 	}
@@ -88,15 +70,18 @@ export function Header() {
 			</div>
 
 			<header id="header" className="header z-50">
+				{/* Logo */}
+
 				{menuListShow ? null : (
 					<a className="flex justify-evenly" href="#">
-						<img className="header-img" src={width > 768 ? LogoWhite : LogoMiniWhite} alt="" />
+						<img className="header-img" src={LogoMiniWhite} alt="" />
 					</a>
 				)}
 
+				{/* Botão de exibir o menu */}
 				<button
 					onClick={() => {
-						handleMenuList();
+						showMenuList();
 					}}
 					type="button"
 					className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all md:hidden
@@ -105,21 +90,23 @@ export function Header() {
 					{menuListShow ? <CaretUp size={32}></CaretUp> : <List size={32}></List>}
 				</button>
 
-				{menuListShow || width >= 768 ? (
+				{/* Lista do Menu */}
+
+				{menuListShow || width >= 720 ? (
 					<ul className={`sm:${handleTranslate()} list z-10`}>
-						<Link to="/" className="list-element" onClick={handleMenuList}>
+						<Link to="/" className="list-element" onClick={showMenuList}>
 							<span>Home</span>
 						</Link>
-						<Link to="/aboutus" className="list-element" onClick={handleMenuList}>
+						<Link to="/aboutus" className="list-element" onClick={showMenuList}>
 							<span>A Transformare</span>
 						</Link>
-						<Link to="/howwedo" className="list-element" onClick={handleMenuList}>
+						<Link to="/howwedo" className="list-element" onClick={showMenuList}>
 							Como fazemos
 						</Link>
-						<Link to="/portfolio" className="list-element" onClick={handleMenuList}>
+						<Link to="/portfolio" className="list-element" onClick={showMenuList}>
 							<span>Portfólio</span>
 						</Link>
-						<Link to="/contact" className="list-element" onClick={handleMenuList}>
+						<Link to="/contact" className="list-element" onClick={showMenuList}>
 							<span>Contato</span>
 						</Link>
 					</ul>

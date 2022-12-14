@@ -1,5 +1,5 @@
-import CarrousselImages from "./../../assets/swiper/CarrousselImages";
-import { Project } from "../../components/layout/project/Project";
+import CarrousselImages from "../../utils/CarrousselBarrel";
+import { Project } from "../../components/shared/project/Project";
 
 
 export function Portfolio() {

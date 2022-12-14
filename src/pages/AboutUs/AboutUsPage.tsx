@@ -1,8 +1,5 @@
-import { TextContainer } from "../../components/layout/TextContainer";
-import foto_socios from "../../assets/aboutus/img_socios.jpeg";
-import foto_capacete from "../../assets/aboutus/img_capacete.jpeg";
-import foto_larissa from "../../assets/aboutus/img_larissa.jpeg";
-import foto_danilo from "../../assets/aboutus/img_danilo.jpeg";
+import { TextContainer } from "../../components/shared/TextContainer";
+import Images from "../../utils/ImageBarrel";
 import "./AboutUsPage.css";
 
 export function AboutUsPage() {
@@ -18,7 +15,7 @@ export function AboutUsPage() {
 				style="blue" 
 			/>
 
-			<img className="aboutus-image" loading="lazy" src={foto_socios} alt="foto_socios" />
+			<img className="aboutus-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
 
 			<TextContainer
 				title="Título"
@@ -26,7 +23,7 @@ export function AboutUsPage() {
 				style="purple"
 			/>
 
-			<img className="aboutus-image" loading="lazy" src={foto_capacete} alt="foto_capacete" />
+			<img className="aboutus-image" loading="lazy" src={Images.img_capacete} alt="foto_capacete" />
 
 			<TextContainer
 				title="Título"
@@ -34,7 +31,7 @@ export function AboutUsPage() {
 				style="blue"
 			/>
 
-			<img className="aboutus-image" loading="lazy" src={foto_larissa} alt="foto_larissa" />
+			<img className="aboutus-image" loading="lazy" src={Images.img_larissa} alt="foto_larissa" />
 
 			<TextContainer
 				title="Larissa Britto"
@@ -42,7 +39,7 @@ export function AboutUsPage() {
 				style="black"
 			/>
 
-			<img className="aboutus-image" loading="lazy" src={foto_danilo} alt="foto_danilo" />
+			<img className="aboutus-image" loading="lazy" src={Images.img_danilo} alt="foto_danilo" />
 
 			<TextContainer
 				title="Danilo Martins"

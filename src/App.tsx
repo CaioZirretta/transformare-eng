@@ -1,8 +1,8 @@
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import { Divider } from "./components/layout/Divider";
+import { Divider } from "./components/shared/Divider";
 import { Footer } from "./components/layout/footer/Footer";
 import { Header } from "./components/layout/header/Header";
-import { HomeButton } from "./components/layout/HomeButton";
+import { HomeButton } from "./components/shared/HomeButton";
 import { AboutUsPage } from "./pages/AboutUs/AboutUsPage";
 import { ContactPage } from "./pages/ContactPage/ContactPage";
 import { HomePage } from "./pages/HomePage";
@@ -23,7 +23,7 @@ function App() {
 				<Route path="/portfolio" element={<Portfolio />} />
 			</Routes>
 
-			{window.innerWidth > 768 ? <HomeButton></HomeButton> : null}
+			{window.innerWidth > 720 ? <HomeButton></HomeButton> : null}
 
 			<Divider color="t-blue" />
 

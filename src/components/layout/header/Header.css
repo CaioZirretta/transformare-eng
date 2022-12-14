@@ -27,7 +27,6 @@
 	md:shadow-lg
 	md:gap-8 
 	md:flex 
-	md:flex-col 
 	md:items-center;
 }
 
@@ -35,8 +34,7 @@
 .header-img {
 	@apply h-14
 	my-2
-	md:w-[36rem]
-	md:h-auto;
+	md:w-12;
 }
 
 .list {
@@ -71,13 +69,7 @@
 	md:text-lg
 	md:py-1 
 	md:px-3
-	md:my-0
-	md:rounded-lg 
-	md:hover:text-xl 
-	md:hover:bg-t-beige 
-	md:hover:text-t-black 
-	md:hover:shadow-[0px_0px_10px_-2px_#000000]  
-	md:hover:shadow-t-beige;
+	md:my-0;
 }
 
 .sticky {

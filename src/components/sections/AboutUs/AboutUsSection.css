@@ -1,12 +1,3 @@
-.container-title-about {
-	@apply text-4xl 
-	font-bold
-	w-full
-	flex
-	px-8
-	my-16;
-}
-
 .container-subitems {
 	@apply flex
 	flex-col
@@ -16,10 +7,18 @@
 }
 
 .container-subitems-image {
-	@apply bg-t-blue 
-	rounded
+	@apply
+	bg-t-beige
+	h-88
+	w-88
+	flex;
+}
+
+.container-subitems-image img{
+	@apply
+	h-full
 	w-full
-	md:w-36;
+	object-cover;
 }
 
 .scroll {

@@ -1,13 +1,29 @@
-import foto_mesa_trabalho from "../../assets/howwedo/img_mesa_trabalho.jpg";
-import foto_planejando from "../../assets/howwedo/img_planejando.jpg";
-import { TextContainer } from "../../components/layout/TextContainer";
+import Images from "../../utils/ImageBarrel"
+import { CategorySurrounding } from "../../components/shared/category/CategorySurrounding";
+import { CategoryTopic } from "../../components/shared/category/CategoryTopic";
+import { TextContainer } from "../../components/shared/TextContainer";
 
 export function HowWeDoPage() {
 	return (
 		<section className="px-8">
-			<h1 className="py-16 text-center text-3xl">
+			<h1 className="py-16 text-center text-4xl">
 				<strong>Como fazemos</strong>
 			</h1>
+			<div className="mt-8"></div>
+			<CategorySurrounding start />
+			<CategoryTopic
+				number="01"
+				title="Exemplo de título para categoria"
+				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+			/>
+			<CategoryTopic
+				number="02"
+				title="Exemplo de título para categoria"
+				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+			/>
+			<CategorySurrounding end />
+			
+			<div className="mb-20"></div>
 
 			<TextContainer
 				title="Título"
@@ -15,7 +31,7 @@ export function HowWeDoPage() {
 				style="blue"
 			/>
 
-			<img className="aboutus-image" loading="lazy" src={foto_planejando} alt="foto_socios" />
+			<img className="aboutus-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
 
 			<TextContainer
 				title="Título"
@@ -23,7 +39,7 @@ export function HowWeDoPage() {
 				style="purple"
 			/>
 
-			<img className="aboutus-image mb-20" loading="lazy" src={foto_mesa_trabalho} alt="foto_socios" />
+			<img className="aboutus-image mb-20" loading="lazy" src={Images.img_socios} alt="foto_socios" />
 		</section>
 	);
 }
