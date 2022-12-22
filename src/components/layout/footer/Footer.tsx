@@ -16,8 +16,8 @@ export function Footer() {
 	function handleForm(event: FormEvent) {}
 
 	return (
-		<footer id="contact" className="bg-t-white pb-8 px-8 flex justify-around overflow-y-hidden">
-			<div className="flex flex-col items-center gap-8 w-full md:flex-row md:w-[66%]">
+		<footer id="contact" className="bg-t-white pb-8 px-10  flex justify-around overflow-y-hidden">
+			<div className="flex flex-col items-center gap-8 w-full lg:flex-row lg:w-[66%]">
 				<h2 className="text-2xl font-bold text-t-black self-start">
 					Dúvidas <br />e Orçamentos
 				</h2>
@@ -25,9 +25,9 @@ export function Footer() {
 				<form action="submit" className="h-full w-full flex flex-col text-t-black">
 					<input className="input" placeholder="Nome" />
 					<input className="input -mt-1" placeholder="Sobrenome" />
-					<div className="flex flex-col md:flex-row md:w-full">
-						<input id="form-mail" className="input -mt-1 md:w-[50%]" placeholder="E-mail" />
-						<input id="form-phone" className="input -mt-1 md:w-[50%]" placeholder="Telefone" />
+					<div className="flex flex-col lg:flex-row lg:w-full">
+						<input id="form-mail" className="input -mt-1 lg:w-[50%]" placeholder="E-mail" />
+						<input id="form-phone" className="input -mt-1 lg:w-[50%]" placeholder="Telefone" />
 					</div>
 					<textarea
 						className="input overflow-x-hidden resize-none -mt-1 h-36"
@@ -55,7 +55,7 @@ export function Footer() {
 
 				<div className="flex flex-col justify-between my-6 h-[100%] w-full gap-8 text-t-dark-purple">
 					<div className="flex w-full gap-4 text-t-black flex-row">
-						<div className="flex justify-center w-full md:w-auto gap-4">
+						<div className="flex justify-center w-full lg:w-auto gap-4">
 							<button
 								className="button-media"
 								onMouseEnter={() => {
@@ -91,7 +91,7 @@ export function Footer() {
 							</button>
 						</div>
 
-						<div className="hidden md:flex self-center text-xl font-bold ">
+						<div className="hidden lg:flex self-center text-xl font-bold ">
 							<h2>{mediaName}</h2>
 						</div>
 					</div>

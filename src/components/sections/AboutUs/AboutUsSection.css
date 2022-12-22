@@ -3,24 +3,26 @@
 	flex-col
 	justify-center
 	items-center
-	md:flex-row;
+	w-full
+	lg:h-[22rem]
+	lg:flex-row
+	lg:max-w-[44rem];
 }
 
 .container-subitems-image {
 	@apply
-	bg-t-beige
-	h-88
-	w-88
-	flex;
+	bg-red-600
+	flex
+	lg:w-[50%];
 }
 
 .container-subitems-image img{
 	@apply
-	h-full
+	h-88
 	w-full
 	object-cover;
 }
 
 .scroll {
-	@apply md:mt-32;
+	@apply lg:mt-32;
 }

@@ -3,7 +3,9 @@
 }
 
 .image-swiper {
-	@apply h-60;
+	@apply h-60
+	lg:w-[59%]
+	lg:h-[20%];
 }
 
 .image-swiper .swiper-button-next,
@@ -20,7 +22,11 @@
 }
 
 .testimonial-swiper {
-	@apply h-[34rem] overflow-y-visible;
+	@apply 
+	h-[34rem] 
+	overflow-y-visible 
+	lg:w-[43%]
+	lg:max-w-[52rem];
 }
 
 .testimonial-swiper .swiper-button-next,

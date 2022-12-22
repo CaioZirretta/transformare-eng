@@ -84,7 +84,7 @@ export function Header() {
 						showMenuList();
 					}}
 					type="button"
-					className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all md:hidden
+					className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all lg:hidden
 				${menuListShow ? "rotate-180" : ""}`}
 				>
 					{menuListShow ? <CaretUp size={32}></CaretUp> : <List size={32}></List>}

@@ -18,7 +18,7 @@
 		"removeComments": true,
 		"baseUrl": ".",
 		"paths": {
-			"@assets/*": ["./src/assets/*"]
+			"layout/*": ["./src/components/layout/*"]
 		}
 	},
 	"include": ["src/**/*"],

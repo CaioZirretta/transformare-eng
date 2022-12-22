@@ -21,20 +21,20 @@
 	fixed
 	top-10
 	left-0
-	md:static
-	md:h-fit 
-	md:text-t-white 
-	md:shadow-lg
-	md:gap-8 
-	md:flex 
-	md:items-center;
+	lg:static
+	lg:h-fit 
+	lg:text-t-white 
+	lg:shadow-lg
+	lg:gap-8 
+	lg:flex 
+	lg:items-center;
 }
 
 
 .header-img {
 	@apply h-14
 	my-2
-	md:w-12;
+	lg:w-12;
 }
 
 .list {
@@ -49,14 +49,14 @@
 	items-center  
 	bg-t-blue 
 	text-t-white
-	md:h-16 
-	md:static 
-	md:inset-0 
-	md:gap-12  
-	md:text-lg 
-	md:bg-none 
-	md:flex-row
-	md:translate-y-0;
+	lg:h-16 
+	lg:static 
+	lg:inset-0 
+	lg:gap-12  
+	lg:text-lg 
+	lg:bg-none 
+	lg:flex-row
+	lg:translate-y-0;
 }
 
 .list-element {
@@ -66,10 +66,10 @@
 	hover:border-t-white
 	transition-all
 	text-3xl
-	md:text-lg
-	md:py-1 
-	md:px-3
-	md:my-0;
+	lg:text-lg
+	lg:py-1 
+	lg:px-3
+	lg:my-0;
 }
 
 .sticky {

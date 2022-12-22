@@ -5,13 +5,14 @@ interface TextContainerProps {
 	description: string;
 	descriptionTextSize?: string;
 	style: "blue" | "purple" | "black" | "beige" | "transparent";
+	className?: string;
 	button?: boolean;
 	buttonTitle?: string;
 	buttonColor?: "blue" | "purple" | "transparent";
 	redirectUrl?: string;
 }
 
-export function TextContainer({ title, description, descriptionTextSize, style, button, redirectUrl, buttonTitle, buttonColor }: TextContainerProps) {
+export function TextContainer({ title, description, descriptionTextSize, style, className, button, redirectUrl, buttonTitle, buttonColor }: TextContainerProps) {
 	const buttonStyle = buttonColor ? getButtonStyle(buttonColor) : getButtonStyle("transparent");
 
 	redirectUrl = button ? redirectUrl : "/";
@@ -48,7 +49,7 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 	}
 
 	return (
-		<div className={`flex flex-col w-88 px-10 py-16 gap-6 ${getStyle(style)} md:w-[22rem] md:h-[22rem] md:py-12 md:justify-evenly`}>
+		<div className={`flex flex-col px-10 py-16 gap-6 ${getStyle(style)} lg:h-full lg:py-12 lg:justify-evenly ${className}`}>
 			{title ? (
 				<>
 					<h3 className="text-3xl">{title}</h3>
@@ -62,7 +63,7 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 
 			{button ? (
 				<Link to={redirectUrl!}>
-					<button className={`border-2 px-6 py-2 w-fit ${buttonStyle} font-bold mt-4 md:w-full;`}>{buttonTitle}</button>
+					<button className={`border-2 px-6 py-2 w-fit ${buttonStyle} font-bold mt-4 lg:w-full;`}>{buttonTitle}</button>
 				</Link>
 			) : null}
 		</div>
