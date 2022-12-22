@@ -2,13 +2,6 @@
 	@apply w-full;
 }
 
-.image-swiper,
-.testimonial-swiper {
-	@apply
-	md:w-[47.25rem]
-	;
-}
-
 .image-swiper {
 	@apply h-60;
 }
@@ -27,7 +20,7 @@
 }
 
 .testimonial-swiper {
-	@apply h-[34rem] overflow-y-visible md:w-[35.5rem];
+	@apply h-[34rem] overflow-y-visible;
 }
 
 .testimonial-swiper .swiper-button-next,
@@ -45,22 +38,19 @@
 	invert
 	bg-cover
 	bg-origin-content
-	bg-no-repeat
-	md:top-[30%];
+	bg-no-repeat;
 }
 
 .testimonial-swiper .swiper-button-next {
 	@apply 
 	bg-arrow-right
-	right-11
-	md:-right-6;	
+	right-11;	
 }
 
 .testimonial-swiper .swiper-button-prev {
 	@apply 
 	bg-arrow-left
-	left-11
-	md:-left-6;
+	left-11;
 }
 
 .testimonial-swiper .swiper-button-next::after,
