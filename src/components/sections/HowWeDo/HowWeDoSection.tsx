@@ -13,7 +13,7 @@ export function HowWeDoSection() {
 				<h2 className="text-t-black">Como fazemos</h2>
 			</div>
 
-			<div className="flex flex-col justify-center lg:flex-row lg:w-[59%] lg:max-w-[44rem]">
+			<div className="flex flex-col justify-center lg:flex-row lg:w-[55.1%] lg:max-w-[44rem]">
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
@@ -22,9 +22,10 @@ export function HowWeDoSection() {
 					buttonTitle="Nossos Serviços"
 					buttonColor="blue"
 					redirectUrl="/aboutus"
+					className="lg:w-[50%]"
 				></TextContainer>
 
-				<img className="h-88 w-88 object-cover lg:w-[112%]" src={Images.img_mesa_trabalho} alt="" />
+				<img className="h-88 w-88 object-cover lg:w-[50%]" src={Images.img_mesa_trabalho} alt="" />
 			</div>
 		</section>
 	);

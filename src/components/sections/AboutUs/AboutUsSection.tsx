@@ -16,6 +16,7 @@ export function AboutUsSection() {
 							previewing layouts."
 					style="blue"
 					className="lg:w-[50%]"
+					hFull
 				></TextContainer>
 
 				<div className="container-subitems-image">
@@ -35,6 +36,7 @@ export function AboutUsSection() {
 					button
 					redirectUrl="/aboutus"
 					buttonTitle="Saiba mais"
+					hFull
 				></TextContainer>
 			</div>
 		</section>

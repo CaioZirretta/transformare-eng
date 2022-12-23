@@ -10,9 +10,10 @@ interface TextContainerProps {
 	buttonTitle?: string;
 	buttonColor?: "blue" | "purple" | "transparent";
 	redirectUrl?: string;
+	hFull?: boolean;
 }
 
-export function TextContainer({ title, description, descriptionTextSize, style, className, button, redirectUrl, buttonTitle, buttonColor }: TextContainerProps) {
+export function TextContainer({ title, description, descriptionTextSize, style, className, button, redirectUrl, buttonTitle, buttonColor, hFull }: TextContainerProps) {
 	const buttonStyle = buttonColor ? getButtonStyle(buttonColor) : getButtonStyle("transparent");
 
 	redirectUrl = button ? redirectUrl : "/";
@@ -49,7 +50,7 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 	}
 
 	return (
-		<div className={`flex flex-col px-10 py-16 gap-6 ${getStyle(style)} lg:h-full lg:py-12 lg:justify-evenly ${className}`}>
+		<div className={`flex flex-col px-10 py-16 gap-6 ${getStyle(style)} ${hFull ? "lg:h-full" : ""} lg:py-12 lg:justify-evenly ${className}`}>
 			{title ? (
 				<>
 					<h3 className="text-3xl">{title}</h3>
@@ -57,7 +58,7 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 				</>
 			) : (
 				<>
-					<div className={`w-full break-words text-center text-${descriptionTextSize}`}>{description}</div>
+					<div className={`w-full break-words text-center lg:text-start text-${descriptionTextSize}`}>{description}</div>
 				</>
 			)}
 

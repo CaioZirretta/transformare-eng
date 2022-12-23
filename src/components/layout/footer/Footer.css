@@ -5,6 +5,10 @@
 	p-4;
 }
 
+.input:focus{
+	@apply outline-none;
+}
+
 .input::placeholder {
 	@apply text-t-dark-purple opacity-40;
 }

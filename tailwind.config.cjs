@@ -23,11 +23,12 @@ module.exports = {
 				"t-md-beige": "0px 0px 10px -2px #ded9c6",
 			},
 			backgroundImage: {
-				'arrow-left': 'url("./src/assets/svg/arrow-left.svg")',
-				'arrow-right': 'url("./src/assets/svg/arrow-right.svg")',
+				'arrow-left': 'url("./public/svg/arrow-left.svg")',
+				'arrow-right': 'url("./public/svg/arrow-right.svg")',
 			},
 			spacing: {
-				'88': "22rem"
+				'88': "22rem",
+				'196': "44rem"
 			}
 		},
 	},

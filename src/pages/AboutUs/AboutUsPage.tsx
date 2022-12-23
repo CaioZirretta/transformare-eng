@@ -4,48 +4,59 @@ import "./AboutUsPage.css";
 
 export function AboutUsPage() {
 	return (
-		<section className="px-8">
+		<section className="px-8 flex flex-col">
 			<h1 className="py-16 text-center text-3xl">
-				<strong>Portfólio</strong>
+				<strong>A Transformare</strong>
 			</h1>
 
-			<TextContainer 
-				description="Linhas que transformam e contam novas histórias." 
-				descriptionTextSize="3xl" 
-				style="blue" 
-			/>
+			<div className="aboutus-page-container">
+				<TextContainer 
+					description="Linhas que transformam e contam novas histórias." 
+					descriptionTextSize="3xl" 
+					style="blue" 
+					className="aboutus-page-text-container" />
+				<img className="aboutus-page-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
+			</div>
 
-			<img className="aboutus-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
+			<div className="aboutus-page-container lg:flex-row-reverse">
+				<TextContainer
+					title="Título"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups"
+					style="purple"
+					className="aboutus-page-text-container"
+				/>
+				<img className="aboutus-page-image" loading="lazy" src={Images.img_conversando} alt="foto_socios" />
+			</div>
 
-			<TextContainer
-				title="Título"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups"
-				style="purple"
-			/>
+			<div className="aboutus-page-container">
+				<TextContainer
+					title="Título"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
+					style="blue"
+					className="aboutus-page-text-container"
+				/>
+				<img className="aboutus-page-image" loading="lazy" src={Images.img_capacete} alt="foto_capacete" />
+			</div>
 
-			<img className="aboutus-image" loading="lazy" src={Images.img_capacete} alt="foto_capacete" />
+			<div className="aboutus-page-container lg:flex-row-reverse">
+				<TextContainer
+					title="Larissa Britto"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
+					style="black"
+					className="aboutus-page-text-container"
+				/>
+				<img className="aboutus-page-image" loading="lazy" src={Images.img_larissa} alt="foto_larissa" />
+			</div>
 
-			<TextContainer
-				title="Título"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
-				style="blue"
-			/>
-
-			<img className="aboutus-image" loading="lazy" src={Images.img_larissa} alt="foto_larissa" />
-
-			<TextContainer
-				title="Larissa Britto"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
-				style="black"
-			/>
-
-			<img className="aboutus-image" loading="lazy" src={Images.img_danilo} alt="foto_danilo" />
-
-			<TextContainer
-				title="Danilo Martins"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
-				style="beige"
-			/>
+			<div className="aboutus-page-container">
+				<TextContainer
+					title="Danilo Martins"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
+					style="beige"
+					className="aboutus-page-text-container"
+				/>
+				<img className="aboutus-page-image" loading="lazy" src={Images.img_danilo} alt="foto_danilo" />
+			</div>
 		</section>
 	);
 }

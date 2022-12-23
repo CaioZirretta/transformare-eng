@@ -5,7 +5,15 @@
 .image-swiper {
 	@apply h-60
 	lg:w-[59%]
-	lg:h-[20%];
+	lg:h-[32rem]
+	bg-red-700;
+}
+
+.image-swiper .swiper-slide img {
+	@apply block 
+	w-full 
+	h-full 
+	object-cover;
 }
 
 .image-swiper .swiper-button-next,
@@ -13,26 +21,24 @@
 	@apply text-t-white font-bold;
 }
 
-.image-swiper .swiper-slide img {
-	@apply 
-	block 
-	w-full 
-	h-full 
-	object-cover;
+.testimonial-swiper {
+	@apply h-[34rem] 
+	overflow-y-visible
+	lg:w-full
+	lg:flex
+	lg:justify-around;
 }
 
-.testimonial-swiper {
-	@apply 
-	h-[34rem] 
-	overflow-y-visible 
-	lg:w-[43%]
-	lg:max-w-[52rem];
+.testimonial-swiper .swiper-slide {
+	@apply flex 
+	justify-center 
+	pb-8
+	lg:w-[50%];
 }
 
 .testimonial-swiper .swiper-button-next,
 .testimonial-swiper .swiper-button-prev {
-	@apply
-	top-[93.5%]
+	@apply top-[93.5%]
 	text-t-white
 	bg-t-yellow
 	scale-75
@@ -44,24 +50,25 @@
 	invert
 	bg-cover
 	bg-origin-content
-	bg-no-repeat;
+	bg-no-repeat
+	lg:top-[28.5%];
 }
 
 .testimonial-swiper .swiper-button-next {
-	@apply 
-	bg-arrow-right
-	right-11;	
+	@apply bg-arrow-right
+	right-12
+	lg:left-[77%];
 }
 
 .testimonial-swiper .swiper-button-prev {
-	@apply 
-	bg-arrow-left
-	left-11;
+	@apply bg-arrow-left
+	left-12
+	lg:left-[20%];
 }
 
 .testimonial-swiper .swiper-button-next::after,
 .testimonial-swiper .swiper-button-prev::after {
-	@apply content-none ;
+	@apply content-none;
 }
 
 .testimonial-swiper .swiper-button-next::before,
