@@ -1,5 +1,5 @@
 .project-swiper {
-	@apply h-60;
+	@apply h-60 lg:h-96;
 }
 
 .project-swiper .swiper-slide img {

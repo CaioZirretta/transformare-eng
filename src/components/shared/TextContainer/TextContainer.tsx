@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import "./TextContainer.css";
 
 interface TextContainerProps {
 	title?: string;
@@ -10,16 +11,15 @@ interface TextContainerProps {
 	buttonTitle?: string;
 	buttonColor?: "blue" | "purple" | "transparent";
 	redirectUrl?: string;
-	hFull?: boolean;
 }
 
-export function TextContainer({ title, description, descriptionTextSize, style, className, button, redirectUrl, buttonTitle, buttonColor, hFull }: TextContainerProps) {
+export function TextContainer({ title, description, descriptionTextSize, style, className, button, redirectUrl, buttonTitle, buttonColor }: TextContainerProps) {
 	const buttonStyle = buttonColor ? getButtonStyle(buttonColor) : getButtonStyle("transparent");
 
 	redirectUrl = button ? redirectUrl : "/";
 	descriptionTextSize = descriptionTextSize ? descriptionTextSize : "md";
 
-	function getStyle(style: string) {
+	function getStyle(style: string): string {
 		switch (style) {
 			case "blue":
 				return "bg-t-blue text-t-white";
@@ -31,9 +31,8 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 				return "bg-t-black text-t-white";
 			case "beige":
 				return "bg-t-beige text-t-black";
-			default:
-				return "";
 		}
+		return "";
 	}
 
 	function getButtonStyle(style: string): string {
@@ -44,22 +43,28 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 				return "";
 			case "transparent":
 				return "bg-transparent border-t-white text-t-white";
-			default:
-				return "";
 		}
+		return "";
 	}
 
 	return (
-		<div className={`flex flex-col px-10 py-16 gap-6 ${getStyle(style)} ${hFull ? "lg:h-full" : ""} lg:py-12 lg:justify-evenly ${className}`}>
+		<div className={`flex flex-col w-full h-full px-[13%] py-16 gap-6 ${getStyle(style)} justify-center  lg:py-12 lg:justify-evenly ${className}`}>
 			{title ? (
 				<>
-					<h3 className="text-3xl">{title}</h3>
-					<span className="flex w-full">{description}</span>
+					<h3 className="scaling-text font-bold">{title}</h3>
+					<span className="scaling-text-mini flex w-full">{description}</span>
 				</>
 			) : (
-				<>
-					<div className={`w-full break-words text-center lg:text-start text-${descriptionTextSize}`}>{description}</div>
-				</>
+				<div className={`text-3xl
+					h-fit 
+					w-full 
+					text-center 
+					lg:text-start 
+					xl:text-3xl 
+					xl:pl-[13%]
+					xl:pr-0
+					2xl:text-5xl`
+				}>{description}</div>
 			)}
 
 			{button ? (

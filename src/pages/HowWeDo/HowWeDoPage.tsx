@@ -1,45 +1,53 @@
-import Images from "../../utils/ImageBarrel"
+import { Footer } from "../../components/layout/footer/Footer";
 import { CategorySurrounding } from "../../components/shared/category/CategorySurrounding";
 import { CategoryTopic } from "../../components/shared/category/CategoryTopic";
-import { TextContainer } from "../../components/shared/TextContainer";
+import { Divider } from "../../components/shared/Divider";
+import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
+import Images from "../../utils/ImageBarrel";
+import "../Page.css";
 
 export function HowWeDoPage() {
 	return (
-		<section className="px-8">
-			<h1 className="py-16 text-center text-4xl">
-				<strong>Como fazemos</strong>
-			</h1>
-			<div className="mt-8"></div>
-			<CategorySurrounding start />
-			<CategoryTopic
-				number="01"
-				title="Exemplo de título para categoria"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
-			/>
-			<CategoryTopic
-				number="02"
-				title="Exemplo de título para categoria"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
-			/>
-			<CategorySurrounding end />
-			
-			<div className="mb-20"></div>
+		<section className="px-8 lg:flex lg:flex-col lg: justify-center lg:items-center">
+			<h1 className="title">Como fazemos</h1>
 
-			<TextContainer
-				title="Título"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
-				style="blue"
-			/>
+			<div className="flex flex-col items-center">
+				<div className="lg:w-[61%]">
+					<CategorySurrounding start />
+					<CategoryTopic
+						number="01"
+						title="Exemplo de título para categoria"
+						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+					/>
+					<CategoryTopic
+						number="02"
+						title="Exemplo de título para categoria"
+						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+					/>
+					<CategorySurrounding end />
+				</div>
+			</div>
 
-			<img className="aboutus-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
+			<div className="howwedo-grid">
+				<TextContainer
+					title="Título"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
+					style="blue"
+				/>
 
-			<TextContainer
-				title="Título"
-				description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
-				style="purple"
-			/>
+				<img className="page-image" loading="lazy" src={Images.img_planejando} />
 
-			<img className="aboutus-image mb-20" loading="lazy" src={Images.img_socios} alt="foto_socios" />
+				<TextContainer
+					title="Título"
+					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
+					style="purple"
+				/>
+
+				<img className="page-image" loading="lazy" src={Images.img_mesa_trabalho} />
+			</div>
+			<Divider color="t-blue" />
+
+			<Footer />
 		</section>
 	);
 }

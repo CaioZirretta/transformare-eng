@@ -1,0 +1,8 @@
+.section-image {
+	@apply h-full object-cover;
+}
+
+.section-image,
+.section-text-container {
+	@apply aspect-square;
+}

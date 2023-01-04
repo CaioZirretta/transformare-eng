@@ -1,6 +1,7 @@
-import { TextContainer } from "../../shared/TextContainer";
+import { TextContainer } from "../../shared/TextContainer/TextContainer";
 import Images from "../../../utils/ImageBarrel";
 import "./AboutUsSection.css";
+import "../Section.css";
 
 export function AboutUsSection() {
 	return (
@@ -9,36 +10,36 @@ export function AboutUsSection() {
 				<h2 className="w-full text-t-black">A Transformare</h2>
 			</div>
 
-			<div className="container-subitems">
+			<div className="lg:w-[60.75%] grid grid-cols-1 grid-rows-4 lg:grid-cols-2 lg:grid-rows-2">
+				{/* <div className="container-subitems"> */}
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for
 							previewing layouts."
 					style="blue"
-					className="lg:w-[50%]"
-					hFull
+					className="section-text-ontainer"
 				></TextContainer>
 
-				<div className="container-subitems-image">
-					<img src={Images.img_conversando} alt="" />
-				</div>
-			</div>
+				{/* <div className="container-subitems-image"> */}
+				<img className="section-image" src={Images.img_conversando} alt="" />
+				{/* </div> */}
+				{/* </div> */}
 
-			<div className="container-subitems flex-col-reverse lg:flex-row">
-				<div className="container-subitems-image">
-					<img src={Images.img_socios} alt="" />
-				</div>
+				{/* <div className="container-subitems flex-col-reverse lg:flex-row"> */}
+				{/* <div className="container-subitems-image"> */}
+				<img className="section-image" src={Images.img_socios} alt="" />
+				{/* </div> */}
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
 					style="purple"
-					className="lg:w-[50%]"
+					className=" section-text-ontainer"
 					button
 					redirectUrl="/aboutus"
 					buttonTitle="Saiba mais"
-					hFull
 				></TextContainer>
 			</div>
+			{/* </div> */}
 		</section>
 	);
 }

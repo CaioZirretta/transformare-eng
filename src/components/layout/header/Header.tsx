@@ -50,50 +50,50 @@ export function Header() {
 
 	function showMenuList() {
 		setMenuListShow(!menuListShow);
-		lockScroll();
+		
+		if (width < 720) {
+			lockScroll();
+		}
 	}
 
 	function handleTranslate() {
-		width < 720 ? (menuListShow ? "-translate-y-0" : "-translate-y-full") : null;
+		menuListShow ? "-translate-y-0" : "-translate-y-full";
 	}
 
 	function lockScroll() {
-		if (width < 720) {
-			document.body.style.overflow ? (document.body.style.overflow = "") : (document.body.style.overflow = "hidden");
-		}
+		document.querySelector("body")!.classList.toggle("lock-scroll");
 	}
 
 	return (
 		<>
-			<div className="header-top-text z-50">
+			<div className="fixed top-0 left-0 w-full flex justify-center items-center bg-t-dark-purple text-t-white h-10 z-50">
 				<h2>Olá, solicite seu orçamento!</h2>
 			</div>
 
-			<header id="header" className="header z-50">
-				{/* Logo */}
-
+			<header id="header" className="bg-t-blue fixed w-full top-10 left-0 p-4 z-50 text-t-white lg:static lg:h-fit lg:shadow-lg lg:gap-8 lg:flex lg:items-center">
 				{menuListShow ? null : (
-					<a className="flex justify-evenly" href="#">
-						<img className="header-img" src={LogoMiniWhite} alt="" />
-					</a>
+					<Link to="/" className="flex justify-evenly">
+						<img className=" h-14 my-2 lg:w-12" src={LogoMiniWhite} alt="" />
+					</Link>
 				)}
 
-				{/* Botão de exibir o menu */}
 				<button
 					onClick={() => {
 						showMenuList();
 					}}
 					type="button"
 					className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all lg:hidden
-				${menuListShow ? "rotate-180" : ""}`}
+						${menuListShow ? "rotate-180" : ""}`}
 				>
-					{menuListShow ? <CaretUp size={32}></CaretUp> : <List size={32}></List>}
+					{menuListShow ? <CaretUp size={32} /> : <List size={32} />}
 				</button>
 
-				{/* Lista do Menu */}
-
 				{menuListShow || width >= 720 ? (
-					<ul className={`sm:${handleTranslate()} list z-10`}>
+					<nav
+						className={`lg:${handleTranslate()} 
+							w-full h-full fixed top-0 left-0 flex flex-col justify-center items-center  bg-t-blue text-t-white
+							lg:h-16 lg:static lg:inset-0 lg:gap-12  lg:text-lg lg:bg-none lg:flex-rowlg:translate-y-0 z-10`}
+					>
 						<Link to="/" className="list-element" onClick={showMenuList}>
 							<span>Home</span>
 						</Link>
@@ -109,7 +109,7 @@ export function Header() {
 						<Link to="/contact" className="list-element" onClick={showMenuList}>
 							<span>Contato</span>
 						</Link>
-					</ul>
+					</nav>
 				) : null}
 			</header>
 		</>

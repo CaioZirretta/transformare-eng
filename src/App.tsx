@@ -17,17 +17,13 @@ function App() {
 			
 			<Routes>
 				<Route path="/" element={<HomePage />} />
-				<Route path="/contact" element={<ContactPage />} />
 				<Route path="/aboutus" element={<AboutUsPage />} />
 				<Route path="/howwedo" element={<HowWeDoPage />} />
 				<Route path="/portfolio" element={<Portfolio />} />
+				<Route path="/contact" element={<ContactPage />} />
 			</Routes>
 
 			{window.innerWidth > 720 ? <HomeButton></HomeButton> : null}
-
-			<Divider color="t-blue" />
-
-			<Footer />
 		</Router>
 	);
 }

@@ -1,64 +1,3 @@
-.header-top-text{
-	@apply
-	fixed
-	top-0
-	left-0
-	w-full
-	flex
-	justify-center
-	items-center
-	bg-t-dark-purple
-	text-t-white
-	z-20
-	h-10
-}
-
-.header {
-	@apply bg-t-blue 
-	w-full
-	mb-8
-	p-4
-	fixed
-	top-10
-	left-0
-	lg:static
-	lg:h-fit 
-	lg:text-t-white 
-	lg:shadow-lg
-	lg:gap-8 
-	lg:flex 
-	lg:items-center;
-}
-
-
-.header-img {
-	@apply h-14
-	my-2
-	lg:w-12;
-}
-
-.list {
-	@apply w-full 
-	h-full 
-	fixed 
-	top-0 
-	left-0 
-	flex 
-	flex-col 
-	justify-center 
-	items-center  
-	bg-t-blue 
-	text-t-white
-	lg:h-16 
-	lg:static 
-	lg:inset-0 
-	lg:gap-12  
-	lg:text-lg 
-	lg:bg-none 
-	lg:flex-row
-	lg:translate-y-0;
-}
-
 .list-element {
 	@apply my-8
 	border-b-2
@@ -72,10 +11,6 @@
 	lg:my-0;
 }
 
-.sticky {
-	@apply fixed top-0 left-0 z-50;
-}
-
-.hidden {
-	display: none;
+.lock-scroll {
+	@apply overflow-hidden;
 }

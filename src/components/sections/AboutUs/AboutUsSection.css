@@ -1,4 +1,4 @@
-.container-subitems {
+/* .container-subitems {
 	@apply flex
 	flex-col
 	justify-center
@@ -22,7 +22,10 @@
 	h-88
 	w-full
 	object-cover;
-}
+} */
+
+
+
 
 .scroll {
 	@apply lg:mt-32;

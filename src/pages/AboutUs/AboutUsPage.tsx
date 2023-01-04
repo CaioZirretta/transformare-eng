@@ -1,62 +1,64 @@
-import { TextContainer } from "../../components/shared/TextContainer";
+import { Footer } from "../../components/layout/footer/Footer";
+import { Divider } from "../../components/shared/Divider";
+import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
 import Images from "../../utils/ImageBarrel";
-import "./AboutUsPage.css";
+import "../Page.css";
 
 export function AboutUsPage() {
 	return (
-		<section className="px-8 flex flex-col">
-			<h1 className="py-16 text-center text-3xl">
-				<strong>A Transformare</strong>
-			</h1>
+		<section className="px-8 flex flex-col lg:mb-24 items-center">
+			<h1 className="title">A Transformare</h1>
 
-			<div className="aboutus-page-container">
-				<TextContainer 
-					description="Linhas que transformam e contam novas histórias." 
-					descriptionTextSize="3xl" 
-					style="blue" 
-					className="aboutus-page-text-container" />
-				<img className="aboutus-page-image" loading="lazy" src={Images.img_socios} alt="foto_socios" />
-			</div>
+			<div className="aboutus-grid">
+				<TextContainer
+					description="Linhas que transformam e contam novas histórias."
+					descriptionTextSize="3xl" // Lorem ipsum is placeholder text commonly used in the graphic
+					style="blue"
+					className="page-text-container"
+				/>
 
-			<div className="aboutus-page-container lg:flex-row-reverse">
+				<img className="page-image" loading="lazy" src={Images.img_socios} />
+
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups"
 					style="purple"
-					className="aboutus-page-text-container"
+					className="page-text-container"
 				/>
-				<img className="aboutus-page-image" loading="lazy" src={Images.img_conversando} alt="foto_socios" />
-			</div>
 
-			<div className="aboutus-page-container">
+				<img className="page-image" loading="lazy" src={Images.img_conversando} />
+
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts"
 					style="blue"
-					className="aboutus-page-text-container"
+					className="page-text-container"
 				/>
-				<img className="aboutus-page-image" loading="lazy" src={Images.img_capacete} alt="foto_capacete" />
-			</div>
 
-			<div className="aboutus-page-container lg:flex-row-reverse">
+				<img className="page-image" loading="lazy" src={Images.img_capacete} />
+
 				<TextContainer
 					title="Larissa Britto"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
 					style="black"
-					className="aboutus-page-text-container"
+					className="page-text-container"
 				/>
-				<img className="aboutus-page-image" loading="lazy" src={Images.img_larissa} alt="foto_larissa" />
-			</div>
 
-			<div className="aboutus-page-container">
+				<img className="page-image" loading="lazy" src={Images.img_larissa} />
+
 				<TextContainer
 					title="Danilo Martins"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for previewing layouts."
 					style="beige"
-					className="aboutus-page-text-container"
+					className="page-text-container"
 				/>
-				<img className="aboutus-page-image" loading="lazy" src={Images.img_danilo} alt="foto_danilo" />
+
+				<img className="page-image" loading="lazy" src={Images.img_danilo} />
 			</div>
+
+			<Divider color="t-blue" />
+
+			<Footer />
 		</section>
 	);
 }

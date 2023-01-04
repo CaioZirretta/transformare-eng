@@ -1,0 +1,13 @@
+.scaling-text {
+	@apply 
+	text-3xl
+	xl:text-4xl
+	2xl:text-5xl
+	;
+}
+
+.scaling-text-mini {
+	@apply 
+	
+	2xl:text-xl;
+}

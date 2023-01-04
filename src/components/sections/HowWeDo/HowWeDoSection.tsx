@@ -1,4 +1,4 @@
-import { TextContainer } from "../../shared/TextContainer";
+import { TextContainer } from "../../shared/TextContainer/TextContainer";
 import Images from "../../../utils/ImageBarrel";
 import "./HowWeDoSection.css";
 
@@ -13,7 +13,7 @@ export function HowWeDoSection() {
 				<h2 className="text-t-black">Como fazemos</h2>
 			</div>
 
-			<div className="flex flex-col justify-center lg:flex-row lg:w-[55.1%] lg:max-w-[44rem]">
+			<div className="lg:w-[60.75%] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1">
 				<TextContainer
 					title="Título"
 					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
@@ -22,10 +22,10 @@ export function HowWeDoSection() {
 					buttonTitle="Nossos Serviços"
 					buttonColor="blue"
 					redirectUrl="/aboutus"
-					className="lg:w-[50%]"
+					className="section-text-container"
 				></TextContainer>
 
-				<img className="h-88 w-88 object-cover lg:w-[50%]" src={Images.img_mesa_trabalho} alt="" />
+				<img className="section-image" src={Images.img_mesa_trabalho} alt="" />
 			</div>
 		</section>
 	);

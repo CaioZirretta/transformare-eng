@@ -1,0 +1,30 @@
+.howwedo-grid,
+.aboutus-grid {
+	@apply grid 
+	lg:w-[60.75%];
+}
+
+.howwedo-grid {
+	@apply my-20
+	grid-cols-1
+	grid-rows-4
+	lg:grid-cols-2
+	lg:grid-rows-2;
+}
+
+.aboutus-grid {
+	@apply grid-cols-1
+	grid-rows-10
+	lg:grid-cols-2
+	lg:grid-rows-5;
+}
+
+.page-image {
+	@apply h-full 
+	object-cover;
+}
+
+.page-text-container,
+.page-image {
+	@apply aspect-square;
+}
