@@ -37,7 +37,7 @@ export function Header() {
 
 	return (
 		<>
-			<div className="fixed top-0 left-0 w-full flex justify-center items-center bg-t-dark-purple text-t-white h-10 z-50">
+			<div className="fixed top-0 left-0 w-full flex justify-center items-center bg-t-dark-purple text-t-white h-10 z-50 cursor-default">
 				<h2>Olá, solicite seu orçamento!</h2>
 			</div>
 

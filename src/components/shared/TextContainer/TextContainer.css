@@ -8,6 +8,7 @@
 
 .scaling-text-mini {
 	@apply 
-	
+	font-normal
+	text-base
 	2xl:text-xl;
 }

@@ -32,6 +32,9 @@ module.exports = {
 			},
 			gridTemplateRows: {
 				'10': 'repeat(10, minmax(0, 1fr))'
+			},
+			fontFamily: {
+				'archia': "Archia Regular"
 			}
 		},
 	},

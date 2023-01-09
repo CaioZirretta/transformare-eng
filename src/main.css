@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+	font-family: "Archia Regular";
+	src: local("Archia Regular"), url("./fonts/archia-regular-webfont.woff") format("woff"), url("./fonts/archia-regular-webfont.woff2") format("woff2");
+}
+
 html {
 	@apply scroll-smooth;
 }
@@ -13,17 +18,15 @@ html {
 body {
 	@apply mt-36
 	lg:mt-36
-	overflow-x-hidden ;
+	overflow-x-hidden
+	font-archia;
 }
 
 .title {
 	@apply text-t-dark-purple
-	py-16
 	font-bold 
 	text-center 
-	text-4xl 
-	lg:py-24
+	text-3xl
 	xl:text-5xl
 	2xl:text-7xl;
 }
-

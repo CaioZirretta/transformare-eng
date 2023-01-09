@@ -10,7 +10,7 @@ export function HowWeDoSection() {
 	return (
 		<section id="howwedo" className="flex flex-col items-center justify-center px-10 my-16 lg:px-0">
 			<div className="container-title-howwedo lg:mb-20">
-				<h2 className="text-t-black">Como fazemos</h2>
+				<h2 className="text-t-black title">Como fazemos</h2>
 			</div>
 
 			<div className="lg:w-[60.75%] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1">

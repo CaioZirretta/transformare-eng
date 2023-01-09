@@ -52,7 +52,7 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 			{title ? (
 				<>
 					<h3 className="scaling-text font-bold">{title}</h3>
-					<span className="scaling-text-mini flex w-full">{description}</span>
+					<span className="scaling-text-mini flex w-full text-start">{description}</span>
 				</>
 			) : (
 				<div className={`text-3xl
@@ -68,8 +68,8 @@ export function TextContainer({ title, description, descriptionTextSize, style, 
 			)}
 
 			{button ? (
-				<Link to={redirectUrl!}>
-					<button className={`border-2 px-6 py-2 w-fit ${buttonStyle} font-bold mt-4 lg:w-full;`}>{buttonTitle}</button>
+				<Link to={redirectUrl!} className="flex">
+					<button className={`border-2 text-lg px-6 py-2 w-fit ${buttonStyle} font-bold mt-4 lg:w-full;`}>{buttonTitle}</button>
 				</Link>
 			) : null}
 		</div>

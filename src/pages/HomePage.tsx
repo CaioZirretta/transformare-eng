@@ -13,9 +13,11 @@ export function HomePage() {
 			<HowWeDoSection></HowWeDoSection>
 			<PortfolioSection></PortfolioSection>
 
-			<Divider className="w-[82%]" color="t-blue" />
-
-			<Footer />
+			<Divider className="w-[80%] lg:w-[82%]" color="t-blue" />
+			
+			<div className="flex flex-center mx-8">
+				<Footer />
+			</div>
 		</>
 	);
 }

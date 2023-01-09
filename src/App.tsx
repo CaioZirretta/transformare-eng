@@ -8,7 +8,7 @@ import { ContactPage } from "./pages/ContactPage/ContactPage";
 import { HomePage } from "./pages/HomePage";
 import { HowWeDoPage } from "./pages/HowWeDo/HowWeDoPage";
 import { Portfolio } from "./pages/PortfolioPage/PortfolioPage";
-import "./styles/main.css";
+import "./main.css";
 
 function App() {
 	return (

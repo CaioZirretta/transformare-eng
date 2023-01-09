@@ -5,8 +5,8 @@ import CarrousselImages from "../../utils/CarrousselBarrel";
 
 export function Portfolio() {
 	return (
-		<section className="px-8">
-			<h1 className="title">Portfólio</h1>
+		<section className="px-8 pt-2">
+			<h1 className="title my-16">Portfólio</h1>
 
 			<Project title="Projeto Exemplo [1]" images={CarrousselImages} className="lg:mt-0"/>
 			<Project title="Projeto Exemplo [2]" images={CarrousselImages} />

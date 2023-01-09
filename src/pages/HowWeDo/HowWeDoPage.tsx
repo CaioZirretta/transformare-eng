@@ -47,7 +47,7 @@ export function HowWeDoPage() {
 				<img className="page-image" loading="lazy" src={Images.img_mesa_trabalho} />
 			</div>
 
-			<Divider className="lg:w-[64%]" color="t-blue" />
+			<Divider className="sm:w-[61%] px-16" color="t-blue" />
 
 			<Footer className="w-full" />
 		</section>

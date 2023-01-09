@@ -7,18 +7,21 @@ export function AboutUsSection() {
 	return (
 		<section id="aboutus" className="flex flex-col items-center justify-center w-full px-10">
 			<div className="text-4xl font-bold w-full flex text-center my-16 justify-center lg:my-20">
-				<h2 className="w-full text-t-black">A Transformare</h2>
+				<h2 className="w-full text-t-black title">A Transformare</h2>
 			</div>
 
-			<div className="aboutus-grid lg:w-[60.75%] grid grid-cols-1 grid-rows-4 lg:grid-cols-2 lg:grid-rows-2">
+			<div className="aboutus-grid lg:w-[60.75%] grid grid-cols-1 grid-rows-4 lg:grid-cols-2 lg:grid-rows-2 title">
 					<TextContainer
 						title="Título"
 						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups. and publishing industries for
 							previewing layouts."
 						style="blue"
 					></TextContainer>
+					
 					<img className="section-image" src={Images.img_conversando} alt="" />
+					
 					<img className="section-image" src={Images.img_socios} alt="" />
+					
 					<TextContainer
 						title="Título"
 						description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."

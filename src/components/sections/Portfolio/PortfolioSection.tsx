@@ -34,7 +34,7 @@ export function PortfolioSection() {
 
 	return (
 		<section id="portfolio" className="flex flex-col items-center justify-center bg-t-white mb-16">
-			<div className="text-4xl font-bold w-full flex justify-center mb-16 text-t-black"> Portfólio</div>
+			<div className="text-4xl font-bold w-full flex justify-center mb-16 text-t-black title"> Portfólio</div>
 
 			<Swiper loop lazy autoplay navigation spaceBetween={10} modules={[FreeMode, Navigation]} className="image-swiper mb-16 text-t-black">
 				{carrousselImages.map((source, index) => {

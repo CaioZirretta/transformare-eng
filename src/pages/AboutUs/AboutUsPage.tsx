@@ -7,8 +7,8 @@ import "./AboutUsPage.css";
 
 export function AboutUsPage() {
 	return (
-		<section className="px-8 flex flex-col lg:mb-24 items-center">
-			<h1 className="title">A Transformare</h1>
+		<section className="px-8 flex flex-col lg:px-0 lg:mb-24 items-center">
+			<h1 className="title my-16">A Transformare</h1>
 
 			<div className="aboutus-grid">
 				<TextContainer
