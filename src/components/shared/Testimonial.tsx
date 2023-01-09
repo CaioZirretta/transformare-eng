@@ -15,7 +15,7 @@ export function Testimonial({ imageSource, title, description, className }: Test
 				</div>
 			</div>
 			<div className="lg:pl-6">
-				<span className="text-lg lg:pr-12 lg:text-base">{description}</span>
+				<span className="lg:pr-12 overflow-y-hidden">{description}</span>
 			</div>
 		</div>
 	);

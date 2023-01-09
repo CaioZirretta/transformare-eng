@@ -1,8 +1,13 @@
-.project-swiper {
+.project-swiper, {
 	@apply h-60 lg:h-96;
 }
 
-.project-swiper .swiper-slide img {
+.project-thumb-swiper {
+	@apply h-16 lg:h-32 my-0;
+}
+
+.project-swiper .swiper-slide img,
+.project-thumb-swiper img{
 	@apply block 
 	w-[100%] 
 	h-[100%] 
@@ -64,3 +69,5 @@
 .project-swiper .swiper-button-prev::before {
 	@apply bg-t-dark-gray w-48 h-48;
 }
+
+

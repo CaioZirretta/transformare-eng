@@ -12,7 +12,7 @@ html {
 
 body {
 	@apply mt-36
-	lg:mt-10
+	lg:mt-36
 	overflow-x-hidden ;
 }
 

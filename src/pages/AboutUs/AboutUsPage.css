@@ -1,0 +1,32 @@
+@media screen and (min-width:720px){
+	.aboutus-grid div:nth-of-type(1){
+		order: 1
+	}
+	.aboutus-grid div:nth-of-type(2){
+		order: 4
+	}
+	.aboutus-grid div:nth-of-type(3){
+		order: 5
+	}
+	.aboutus-grid div:nth-of-type(4){
+		order: 8
+	}
+	.aboutus-grid div:nth-of-type(5){
+		order: 9
+	}
+	.aboutus-grid img:nth-of-type(1){
+		order: 2
+	}
+	.aboutus-grid img:nth-of-type(2){
+		order: 3
+	}
+	.aboutus-grid img:nth-of-type(3){
+		order: 6
+	}
+	.aboutus-grid img:nth-of-type(4){
+		order: 7
+	}
+	.aboutus-grid img:nth-of-type(5){
+		order: 10
+	}
+}

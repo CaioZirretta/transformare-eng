@@ -1,0 +1,14 @@
+@media screen and (min-width: 720px) {
+	.howwedo-grid div:nth-of-type(1){
+		order: 1
+	}
+	.howwedo-grid div:nth-of-type(2){
+		order: 4
+	}
+	.howwedo-grid img:nth-of-type(1){
+		order: 2
+	}
+	.howwedo-grid img:nth-of-type(2){
+		order: 3
+	}
+}

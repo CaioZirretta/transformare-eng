@@ -12,7 +12,8 @@ export function HomePage() {
 			<AboutUsSection></AboutUsSection>
 			<HowWeDoSection></HowWeDoSection>
 			<PortfolioSection></PortfolioSection>
-			<Divider color="t-blue" />
+
+			<Divider className="w-[82%]" color="t-blue" />
 
 			<Footer />
 		</>

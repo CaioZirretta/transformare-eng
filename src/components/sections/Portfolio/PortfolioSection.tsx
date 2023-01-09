@@ -1,6 +1,6 @@
 import { Navigation, FreeMode } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Testimonial, TestimonialProps } from "../../shared/Testimonials";
+import { Testimonial, TestimonialProps } from "../../shared/Testimonial";
 import carrousselImages from "../../../utils/CarrousselBarrel";
 
 import "./PortfolioSection.css";
@@ -50,7 +50,7 @@ export function PortfolioSection() {
 				{testimonials.map((item, index) => {
 					return (
 						<SwiperSlide key={index}>
-							<Testimonial className=" lg:w-[39.5%] lg:h-[61%]" imageSource={item.imageSource} title={item.title} description={item.description} />
+							<Testimonial className=" lg:w-[39.5%] lg:h-[70%]" imageSource={item.imageSource} title={item.title} description={item.description} />
 						</SwiperSlide>
 					);
 				})}

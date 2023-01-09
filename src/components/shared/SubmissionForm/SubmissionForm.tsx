@@ -35,7 +35,7 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
 			></textarea>
 
 			<button
-				className="bg-t-blue px-6 py-2 my-8 self-center border-solid border-2 text-t-white text-3xl border-t-blue hover:bg-t-beige hover:text-t-black transition-all lg:self-end lg:my-0"
+				className="bg-t-blue px-6 py-2 my-8 self-center border-2 text-t-white text-3xl border-t-blue lg:self-end lg:my-0"
 				type="submit"
 			>
 				<strong>Enviar</strong>

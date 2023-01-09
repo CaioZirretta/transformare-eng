@@ -3,6 +3,7 @@ import { Divider } from "../../components/shared/Divider";
 import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
 import Images from "../../utils/ImageBarrel";
 import "../Page.css";
+import "./AboutUsPage.css";
 
 export function AboutUsPage() {
 	return (
@@ -56,7 +57,7 @@ export function AboutUsPage() {
 				<img className="page-image" loading="lazy" src={Images.img_danilo} />
 			</div>
 
-			<Divider color="t-blue" />
+			<Divider className="mt-12" color="t-blue" />
 
 			<Footer />
 		</section>

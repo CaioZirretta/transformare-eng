@@ -1,10 +1,11 @@
 import { Footer } from "../../components/layout/footer/Footer";
-import { CategorySurrounding } from "../../components/shared/category/CategorySurrounding";
-import { CategoryTopic } from "../../components/shared/category/CategoryTopic";
+import { CategorySurrounding } from "../../components/shared/Category/CategorySurrounding";
+import { CategoryTopic } from "../../components/shared/Category/CategoryTopic";
 import { Divider } from "../../components/shared/Divider";
 import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
 import Images from "../../utils/ImageBarrel";
 import "../Page.css";
+import "./HowWeDoPage.css";
 
 export function HowWeDoPage() {
 	return (
@@ -45,9 +46,10 @@ export function HowWeDoPage() {
 
 				<img className="page-image" loading="lazy" src={Images.img_mesa_trabalho} />
 			</div>
-			<Divider color="t-blue" />
 
-			<Footer />
+			<Divider className="lg:w-[64%]" color="t-blue" />
+
+			<Footer className="w-full" />
 		</section>
 	);
 }
