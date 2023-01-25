@@ -208,3 +208,6 @@ fabric.properties
 
 .vscode/*
 .idea/*
+
+/.vscode/
+/.idea/
