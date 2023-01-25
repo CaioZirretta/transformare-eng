@@ -1,6 +1,5 @@
 import "./Category.css";
 
-// ? mudar esse nome bosta
 interface CategorySurroundingProps {
 	start?: boolean;
 	end?: boolean;

@@ -6,7 +6,7 @@ export function IntroSection() {
 			<h1 className={`w-[75%] text-center text-4xl`}>
 				<div className="">
 					Linhas que <strong>transformam </strong>
-					{width < 720 ? (
+					{width < 1024 ? (
 						<>
 							<br />
 							<span>e contam</span>

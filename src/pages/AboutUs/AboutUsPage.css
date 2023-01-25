@@ -1,4 +1,4 @@
-@media screen and (min-width:720px){
+@media screen and (min-width:1024px){
 	.aboutus-grid div:nth-of-type(1){
 		order: 1
 	}
@@ -14,6 +14,7 @@
 	.aboutus-grid div:nth-of-type(5){
 		order: 9
 	}
+
 	.aboutus-grid img:nth-of-type(1){
 		order: 2
 	}

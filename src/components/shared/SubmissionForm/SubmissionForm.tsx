@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { FormEvent, useState} from "react";
 import "./SubmissionForm.css";
+import {api} from "../../../libs/api";
 
 interface SubmissionFormProps {
 	className?: string;
@@ -12,7 +13,17 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
 	const inputSize = big ? "input-big" : "input";
 	const textAreaSize = big ? "textArea-big" : "textArea";
 
-	function handleForm() {}
+	function handleForm(event: FormEvent) {
+		event.preventDefault();
+
+		try {
+			api;
+		} catch (err) {
+
+		}
+
+		setFormSent(!formSent);
+	}
 
 	return (
 		<form action="submit" className={`${className} flex flex-col text-t-black`}>

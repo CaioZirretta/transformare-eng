@@ -15,7 +15,7 @@ function App() {
 		<Router>
 			<Header />
 			
-			<Routes>
+			<Routes >
 				<Route path="/" element={<HomePage />} />
 				<Route path="/aboutus" element={<AboutUsPage />} />
 				<Route path="/howwedo" element={<HowWeDoPage />} />
@@ -23,7 +23,7 @@ function App() {
 				<Route path="/contact" element={<ContactPage />} />
 			</Routes>
 
-			{window.innerWidth > 720 ? <HomeButton></HomeButton> : null}
+			{window.innerWidth > 1024 && <HomeButton></HomeButton>}
 		</Router>
 	);
 }

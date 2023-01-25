@@ -15,8 +15,13 @@ export function HowWeDoSection() {
 
 			<div className="lg:w-[60.75%] grid grid-cols-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1">
 				<TextContainer
-					title="Título"
-					description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+					title="CLAREZA NOS PROCESSOS"
+					description="Construção ou reforma, temos um
+								processo construtivo direto,
+								descomplicado e transparente.
+								Gestão eficiente, simplificada e
+								de qualidade, buscando os
+								melhores resultados."
 					style="transparent"
 					button
 					buttonTitle="Nossos Serviços"
