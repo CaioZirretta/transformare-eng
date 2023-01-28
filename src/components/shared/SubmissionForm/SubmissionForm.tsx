@@ -1,6 +1,7 @@
 import { FormEvent, SyntheticEvent, useState } from "react";
 import "./SubmissionForm.css";
 import { api } from "../../../libs/api";
+import { WarningCircle } from "phosphor-react";
 
 interface SubmissionFormProps {
     className?: string;
@@ -19,6 +20,7 @@ type SubmissionFormType = {
 export function SubmissionForm({ className, big }: SubmissionFormProps) {
     const [formSent, setFormSent] = useState<boolean>(false);
     const [formValues, setFormValues] = useState<SubmissionFormType>({});
+    const [formSentError, setFormSentError] = useState<boolean>(false);
 
     const inputSize = big ? "input-big" : "input";
     const textAreaSize = big ? "textArea-big" : "textArea";
@@ -26,18 +28,26 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
     async function handleForm(event: FormEvent) {
         event.preventDefault();
 
+        setFormSent(false);
+
+        const form: HTMLFormElement = document.getElementsByName("submission-form")[0] as HTMLFormElement;
+        const formButton: Element = document.getElementsByName("form-submit-button")[0];
+
+        formButton.setAttribute("disabled", "true");
+
         try {
             await api.post("/", formValues).then(data => {
-                const form: HTMLFormElement = document.getElementsByName("submissionForm")[0] as HTMLFormElement;
                 form.reset();
 
-                setFormSent(!formSent);
+                setFormSent(true);
                 setFormValues({});
-                window.scrollTo(0, 0);
+                setFormSentError(false);
             });
         } catch (err) {
-            return window.alert("error");
+            setFormSentError(true);
         }
+
+        formButton.removeAttribute("disabled");
     }
 
     function handleInputChange(event: FormEvent) {
@@ -46,7 +56,7 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
     }
 
     return (
-        <form name="submissionForm" onSubmit={handleForm} className={`${className} flex flex-col text-t-black`}>
+        <form name="submission-form" onSubmit={handleForm} className={`${className} flex flex-col text-t-black`}>
             <div className="flex flex-col lg:flex-row lg:w-full">
                 <input name="name" required onChange={handleInputChange} className={`${inputSize} -mt-1 lg:w-[50%]`}
                        placeholder="Nome" type="text"/>
@@ -75,13 +85,25 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
                 onChange={handleInputChange}
             ></textarea>
 
+            {formSentError && (<div
+                className="flex flex-col text-center font-bold items-center gap-2 mt-4 lg:mb-6 justify-center text-red-500 lg:flex-row">
+                <WarningCircle size={32}/>
+
+                <div className=" ">Houve um erro ao enviar o formulário, tente novamente.
+                </div>
+
+            </div>)}
+
             <button
-                className="bg-t-blue px-6 py-2 my-8 self-center border-2 text-t-white text-3xl border-t-blue lg:self-end lg:my-0"
-                type="submit">
-                <strong>Enviar</strong>
+                name="form-submit-button"
+                className="bg-t-blue px-6 py-2 my-8 self-center border-2 text-t-white text-3xl border-t-blue font-bold lg:self-end lg:my-0"
+                type="submit"
+            >
+                Enviar
             </button>
 
-            {!formSent && <div className="text-center mt-16 lg:font-bold ">Obrigado pelo contato!</div>}
+            {formSent &&
+                <div className="text-center font-bold lg:mt-16 lg:mb-4 lg:font-bold ">Obrigado pelo contato!</div>}
         </form>
     );
 }

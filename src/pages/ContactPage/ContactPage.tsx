@@ -12,7 +12,7 @@ export function ContactPage() {
 				<strong>transformare.eng@gmail.com</strong>
 			</span>
 
-			<SubmissionForm className="w-[85%] lg:w-[60%] lg:mt-20 lg:mb-16 lg:text-2xl" big />
+			<SubmissionForm className="w-[85%] lg:w-[60%] lg:mt-20 lg:text-2xl" big />
 
 			<Divider className="mx-[7.5%]" color="t-blue" />
 
