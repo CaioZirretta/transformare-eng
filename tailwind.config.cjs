@@ -25,10 +25,13 @@ module.exports = {
 			backgroundImage: {
 				'arrow-left': 'url("/svg/arrow-left.svg")',
 				'arrow-right': 'url("/svg/arrow-right.svg")',
+				'intro-base': 'url("/img/img-base.jpg")',
 			},
 			spacing: {
 				'88': "22rem",
-				'196': "44rem"
+				'120': "30rem",
+				'176': "44rem",
+				'192': "48rem"
 			},
 			gridTemplateRows: {
 				'10': 'repeat(10, minmax(0, 1fr))'

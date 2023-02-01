@@ -1,7 +1,7 @@
 import { Navigation, FreeMode } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Testimonial, TestimonialProps } from "../../shared/Testimonial";
-import carrousselImages from "../../../utils/CarrousselBarrel";
+import { FernandaLevi } from "../../../assets/img/CarrousselImages";
 
 import "./PortfolioSection.css";
 
@@ -37,7 +37,7 @@ export function PortfolioSection() {
 			<div className="text-4xl font-bold w-full flex justify-center mb-16 text-t-black title"> Portfólio</div>
 
 			<Swiper loop lazy autoplay navigation spaceBetween={10} modules={[FreeMode, Navigation]} className="image-swiper mb-16 text-t-black">
-				{carrousselImages.map((source, index) => {
+				{FernandaLevi.map((source, index) => {
 					return (
 						<SwiperSlide key={index}>
 							<img src={source} alt={`img${index}`} />

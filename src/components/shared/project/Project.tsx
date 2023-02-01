@@ -17,12 +17,10 @@ interface ProjectProps {
 }
 
 export function Project({ title, images, className }: ProjectProps) {
-	// const [thumbsSwiper, setThumbsSwiper] = useState<SwiperClass | null>(null);
-
 	return (
 		<div className={`lg:flex lg:justify-center lg:my-16 ${className}`}>
 			<div className="lg:w-[62%]">
-				<h1 className="text-2xl mb-6">
+				<h1 className="text-2xl lg:text-3xl xl:text-4xl my-6">
 					<strong> {title}</strong>
 				</h1>
 				<Swiper
@@ -30,8 +28,6 @@ export function Project({ title, images, className }: ProjectProps) {
 					lazy
 					autoplay
 					navigation
-					spaceBetween={50}
-					// thumbs={{ swiper: thumbsSwiper }}
 					modules={[FreeMode, Navigation, Thumbs]}
 					className="project-swiper text-t-black"
 				>
@@ -43,25 +39,6 @@ export function Project({ title, images, className }: ProjectProps) {
 						);
 					})}
 				</Swiper>
-
-				{/* <Swiper
-					onSwiper={setThumbsSwiper}
-					loop
-					spaceBetween={10}
-					slidesPerView={4}
-					freeMode
-					watchSlidesProgress
-					modules={[FreeMode, Navigation, Thumbs]}
-					className="project-thumb-swiper"
-				>
-					{images.map((source, index) => {
-						return (
-							<SwiperSlide key={index}>
-								<img src={source} alt={`img${index}`} />
-							</SwiperSlide>
-						);
-					})}
-				</Swiper> */}
 			</div>
 		</div>
 	);

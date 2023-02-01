@@ -1,5 +1,5 @@
 import { TextContainer } from "../../shared/TextContainer/TextContainer";
-import Images from "../../../utils/ImageBarrel";
+import Images from "../../../assets/img/LayoutImages";
 import "./AboutUsSection.css";
 import "../Section.css";
 

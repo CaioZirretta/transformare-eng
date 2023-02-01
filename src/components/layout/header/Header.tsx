@@ -23,7 +23,7 @@ export function Header() {
         setShowMenu(!showMenu);
 
         if (width < 1024) {
-            lockScroll();
+            toggleLockScroll();
         }
     }
 
@@ -31,8 +31,14 @@ export function Header() {
         return showMenu ? "-translate-y-0" : "-translate-y-full";
     }
 
-    function lockScroll() {
+    function toggleLockScroll() {
         document.querySelector("body")!.classList.toggle("lock-scroll");
+    }
+
+    function getHeaderIcon() {
+        return <Link to="/" className="flex justify-evenly lg:justify-end lg:w-[20%]">
+            <img className=" h-14 my-2 lg:w-12" src={LogoMiniWhite} alt=""/>
+        </Link>;
     }
 
     return (
@@ -43,18 +49,13 @@ export function Header() {
             </div>
 
             <header id="header"
-                    className="bg-t-blue fixed w-full top-10 left-0 p-4 z-50 text-t-white min-h-20 lg:gap-8 lg:flex lg:items-center">
-                {showMenu && width < 1024 && (
-                    <Link to="/" className="flex justify-evenly lg:justify-end lg:w-[20%]">
-                        <img className=" h-14 my-2 lg:w-12" src={LogoMiniWhite} alt=""/>
-                    </Link>
-                )}
+                    className="bg-t-blue fixed w-full top-10 left-0 p-4 z-50 text-t-white h-28 lg:gap-8 lg:flex lg:items-center">
 
-                {width >= 1024 &&
-                    <Link to="/" className="flex justify-evenly lg:justify-end lg:w-[20%]">
-                        <img className=" h-14 my-2 lg:w-12" src={LogoMiniWhite} alt=""/>
-                    </Link>
-                }
+                {showMenu ? (
+                    width >= 1024 && getHeaderIcon()
+                ): (
+                    getHeaderIcon()
+                )}
 
                 <button
                     onClick={() => {

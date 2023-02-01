@@ -1,7 +1,7 @@
 import { Footer } from "../../components/layout/footer/Footer";
 import { Divider } from "../../components/shared/Divider";
 import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
-import Images from "../../utils/ImageBarrel";
+import Images from "../../assets/img/LayoutImages";
 import "../Page.css";
 import "./AboutUsPage.css";
 

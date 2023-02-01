@@ -4,7 +4,7 @@
 
 @font-face {
 	font-family: "Archia Regular";
-	src: local("Archia Regular"), url("./fonts/archia-regular-webfont.woff") format("woff"), url("./fonts/archia-regular-webfont.woff2") format("woff2");
+	src: local("Archia Regular"), url("./assets/fonts/archia-regular-webfont.woff") format("woff"), url("./assets/fonts/archia-regular-webfont.woff2") format("woff2");
 }
 
 html {
