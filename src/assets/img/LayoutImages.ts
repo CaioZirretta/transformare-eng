@@ -1,3 +1,4 @@
+import img_base from "/img/img_base.jpg"
 import img_capacete from "/img/img_capacete.jpeg"
 import img_conversando from "/img/img_conversando.jpeg"
 import img_danilo from "/img/img_danilo.jpeg"
@@ -7,6 +8,7 @@ import img_planejando from "/img/img_planejando.jpeg"
 import img_socios from "/img/img_socios.jpeg"
 
 export default { 
+	img_base,
 	img_capacete,
 	img_conversando,
 	img_danilo,
