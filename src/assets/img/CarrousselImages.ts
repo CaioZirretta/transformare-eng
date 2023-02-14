@@ -21,12 +21,12 @@ import fl15 from "/img/projects/FernandaLevi/FernandaLevi15.jpg";
 import fl16 from "/img/projects/FernandaLevi/FernandaLevi16.jpg";
 import fl17 from "/img/projects/FernandaLevi/FernandaLevi17.jpg";
 
-import pc1 from "/img/projects/PowerCell/Powercell1.jpeg";
-import pc2 from "/img/projects/PowerCell/Powercell2.jpeg";
-import pc3 from "/img/projects/PowerCell/Powercell3.jpeg";
-import pc4 from "/img/projects/PowerCell/Powercell4.jpeg";
-import pc5 from "/img/projects/PowerCell/Powercell5.jpeg";
-import pc6 from "/img/projects/PowerCell/Powercell6.jpeg";
+import pc1 from "/img/projects/Powercell/Powercell1.jpeg";
+import pc2 from "/img/projects/Powercell/Powercell2.jpeg";
+import pc3 from "/img/projects/Powercell/Powercell3.jpeg";
+import pc4 from "/img/projects/Powercell/Powercell4.jpeg";
+import pc5 from "/img/projects/Powercell/Powercell5.jpeg";
+import pc6 from "/img/projects/Powercell/Powercell6.jpeg";
 
 export const MainCarrousel = [main1, main2, main3, main4];
 

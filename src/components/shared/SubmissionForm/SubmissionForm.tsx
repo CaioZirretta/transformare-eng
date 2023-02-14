@@ -68,7 +68,9 @@ export function SubmissionForm({ className, big }: SubmissionFormProps) {
 
     return (
         <form name="submission-form" ref={formRef} onSubmit={handleForm}
-              className={`${className} flex flex-col text-t-black`}>
+              className={`${className} flex flex-col text-t-black`}
+              data-netlify="true"
+        >
             <div className="flex flex-col lg:flex-row lg:w-full">
                 <input name="name"
                        required
