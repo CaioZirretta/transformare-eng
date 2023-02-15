@@ -29,17 +29,17 @@ export function PortfolioSection() {
                 })}
             </Swiper>
 
-            <Swiper loop lazy autoplay navigation spaceBetween={10} modules={[FreeMode, Navigation]}
-                    className="testimonial-swiper">
-                {Testimonials.map((item: TestimonialProps, index: number) => {
-                    return (
-                        <SwiperSlide key={index}>
-                            <Testimonial className=" lg:w-[39.5%] lg:h-[70%]" imageSource={item.imageSource}
-                                         title={item.title} description={item.description}/>
-                        </SwiperSlide>
-                    );
-                })}
-            </Swiper>
+            {/*<Swiper loop lazy autoplay navigation spaceBetween={10} modules={[FreeMode, Navigation]}*/}
+            {/*        className="testimonial-swiper">*/}
+            {/*    {Testimonials.map((item: TestimonialProps, index: number) => {*/}
+            {/*        return (*/}
+            {/*            <SwiperSlide key={index}>*/}
+            {/*                <Testimonial className=" lg:w-[39.5%] lg:h-[70%]" imageSource={item.imageSource}*/}
+            {/*                             title={item.title} description={item.description}/>*/}
+            {/*            </SwiperSlide>*/}
+            {/*        );*/}
+            {/*    })}*/}
+            {/*</Swiper>*/}
         </section>
     );
 }

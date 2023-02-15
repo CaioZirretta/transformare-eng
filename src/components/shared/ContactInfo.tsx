@@ -24,43 +24,25 @@ export function ContactInfo({className} : ContactInfoProps) {
 			<div className="flex flex-col justify-between my-6 h-[100%] w-full gap-8 text-t-dark-purple lg:w-fit">
 				<div className="flex w-full gap-4 text-t-black flex-row">
 					<div className="flex justify-center w-full lg:w-auto gap-4">
-						<button
-							className="button-media"
-							// onMouseEnter={() => {
-							// 	handleMediaName("Instagram");
-							// }}
-							// onMouseLeave={() => {
-							// 	handleMediaName();
-							// }}
+						<a href="https://www.instagram.com/transformare.eng/"
+						   target="_blank"
+						   className="button-media"
 						>
 							<InstagramLogo className="icon" size={36}></InstagramLogo>
-						</button>
-						<button
-							className="button-media"
-							// onMouseEnter={() => {
-							// 	handleMediaName("LinkedIn");
-							// }}
-							// onMouseLeave={() => {
-							// 	handleMediaName();
-							// }}
+						</a>
+						<a href="https://www.linkedin.com/company/transformare-engenharia/about/"
+						   target="_blank"
+						   className="button-media"
 						>
 							<LinkedinLogo className="icon" size={36}></LinkedinLogo>
-						</button>
-						<button
-							className="button-media"
-							// onMouseEnter={() => {
-							// 	handleMediaName("WhatsApp");
-							// }}
-							// onMouseLeave={() => {
-							// 	handleMediaName();
-							// }}
+						</a>
+						<a href="https://wa.me/5548996731991"
+						   target="_blank"
+						   className="button-media"
 						>
 							<WhatsappLogo className="icon" size={36}></WhatsappLogo>
-						</button>
+						</a>
 					</div>
-					{/* <div className="hidden lg:flex self-center text-xl font-bold ">
-						<h2>{mediaName}</h2>
-					</div> */}
 				</div>
 			</div>
 		</div>
