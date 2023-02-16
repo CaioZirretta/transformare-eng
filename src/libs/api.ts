@@ -1,5 +1,5 @@
 import axios from "axios";
 
-const url = "http://localhost:3000";
+const url = "https://transformare-server.vercel.app/";
 
 export const api = axios.create({ baseURL: url });
