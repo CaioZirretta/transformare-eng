@@ -1,7 +1,7 @@
 import { Footer } from "../../components/layout/footer/Footer";
 import { Divider } from "../../components/shared/Divider";
 import { Project } from "../../components/shared/Project/Project";
-import { LV, PowerCell } from "../../assets/img/CarrousselImages";
+import { LV, PowerCell, SuperGeeks } from "../../assets/img/CarrousselImages";
 
 export function Portfolio() {
     return (
@@ -10,6 +10,7 @@ export function Portfolio() {
 
             <Project title="Reforma F+L" images={LV} className="lg:mt-0"/>
             <Project title="PowerCell" images={PowerCell}/>
+            <Project title="SuperGeeks" images={SuperGeeks}/>
 
             <Divider color="t-blue"/>
 
