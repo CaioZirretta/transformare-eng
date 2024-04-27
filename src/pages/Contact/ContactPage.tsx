@@ -1,6 +1,4 @@
-import { ContactInfo } from "../../components/shared/ContactInfo";
-import { Divider } from "../../components/shared/Divider";
-import { SubmissionForm } from "../../components/shared/SubmissionForm/SubmissionForm";
+import { ContactInfo, Divider, SubmissionForm } from "../../components";
 
 export function ContactPage() {
 	return (

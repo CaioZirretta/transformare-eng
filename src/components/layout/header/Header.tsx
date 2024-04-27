@@ -19,6 +19,10 @@ export function Header() {
         };
     });
 
+    function novoOrcamento() {
+
+    }
+
     function showMenuList() {
         setShowMenu(!showMenu);
 
@@ -43,10 +47,10 @@ export function Header() {
 
     return (
         <>
-            <div
-                className="fixed top-0 left-0 w-full flex justify-center items-center bg-t-dark-purple text-t-white h-10 z-50 cursor-default">
-                <h2>Olá, solicite seu orçamento!</h2>
-            </div>
+            <Link to="/contact"
+                className="fixed top-0 left-0 w-full flex justify-center items-center bg-t-dark-purple text-t-white h-10 z-50">
+                <h2>Olá, solicite seu orçamento aqui!</h2>
+            </Link>
 
             <header id="header"
                     className="bg-t-blue fixed w-full top-10 left-0 p-4 z-50 text-t-white h-28 lg:gap-8 lg:flex lg:items-center">
@@ -58,9 +62,7 @@ export function Header() {
                 )}
 
                 <button
-                    onClick={() => {
-                        showMenuList();
-                    }}
+                    onClick={() => showMenuList() }
                     type="button"
                     className={`p-2 fixed top-14 right-2 text-t-white z-20 rounded-lg transition-all lg:hidden
 						${showMenu ? "rotate-180" : ""}`}
@@ -78,7 +80,7 @@ export function Header() {
                             <span>Home</span>
                         </Link>
                         <Link to="/aboutus" className="list-element" onClick={showMenuList}>
-                            <span>A Transformare</span>
+                            <span>Sobre nós</span>
                         </Link>
                         <Link to="/howwedo" className="list-element" onClick={showMenuList}>
                             <span>Como fazemos</span>

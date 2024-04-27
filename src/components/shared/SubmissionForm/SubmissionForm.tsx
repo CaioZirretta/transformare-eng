@@ -2,7 +2,7 @@ import { FormEvent, useRef, useState } from "react";
 import { api } from "../../../libs/api";
 import { WarningCircle } from "phosphor-react";
 import { SubmissionFormClass, SubmissionFormType } from "./SubmissionFormClass";
-import { phoneMask } from "../../../utils/PhoneMask";
+import phoneMask from "../../../utils/phoneMask";
 import "./SubmissionForm.css";
 
 interface SubmissionFormProps {

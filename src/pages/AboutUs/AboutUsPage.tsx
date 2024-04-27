@@ -1,8 +1,6 @@
-import { Footer } from "../../components/layout/footer/Footer";
-import { Divider } from "../../components/shared/Divider";
-import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
 import Images from "../../assets/img/LayoutImages";
-import "../Page.css";
+import { Footer, Divider, TextContainer } from "../../components";
+import "../Home/Page.css";
 import "./AboutUsPage.css";
 
 export function AboutUsPage() {
