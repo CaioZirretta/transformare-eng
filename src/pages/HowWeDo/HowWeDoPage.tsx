@@ -1,10 +1,6 @@
-import { Footer } from "../../components/layout/footer/Footer";
-import { CategorySurrounding } from "../../components/shared/Category/CategorySurrounding";
-import { CategoryTopic } from "../../components/shared/Category/CategoryTopic";
-import { Divider } from "../../components/shared/Divider";
-import { TextContainer } from "../../components/shared/TextContainer/TextContainer";
 import Images from "../../assets/img/LayoutImages";
-import "../Page.css";
+import { CategorySurrounding, CategoryTopic, Divider, Footer, TextContainer } from "../../components";
+import "../Home/Page.css";
 import "./HowWeDoPage.css";
 
 export function HowWeDoPage() {

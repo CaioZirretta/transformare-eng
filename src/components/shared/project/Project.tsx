@@ -1,7 +1,5 @@
-import { useState } from "react";
 import { FreeMode, Navigation, Thumbs } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
-import SwiperClass from "swiper";
 
 import "swiper/css";
 import "swiper/css/free-mode";
