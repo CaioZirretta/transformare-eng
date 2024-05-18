@@ -25,7 +25,7 @@ module.exports = {
 			backgroundImage: {
 				'arrow-left': 'url("/svg/arrow-left.svg")',
 				'arrow-right': 'url("/svg/arrow-right.svg")',
-				'intro-base': 'url("/img/img_base.jpg")',
+				'banner': 'url("/img/img_banner.jpg")',
 			},
 			spacing: {
 				'88': "22rem",

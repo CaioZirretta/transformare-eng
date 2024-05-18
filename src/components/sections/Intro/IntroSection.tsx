@@ -2,7 +2,7 @@ export function IntroSection() {
 	const width = window.innerWidth;
 
 	return (
-		<section id="#intro" className="h-[86vh] bg-intro-base bg-cover text-t-white flex items-center justify-around py-[70%] lg:py-[17%]">
+		<section id="#intro" className="h-[86vh] bg-banner bg-cover text-t-black flex items-center justify-around py-[70%] lg:py-[17%]">
 			<h1 className={`w-[75%] text-center text-4xl`}>
 				<div className="">
 					Linhas que <strong>transformam </strong>
