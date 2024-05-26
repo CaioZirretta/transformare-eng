@@ -1,4 +1,4 @@
-import { LV, PowerCell, SuperGeeks } from "../../assets/img/CarrousselImages";
+import { Approach, DanielFran, Farah, LV, Nathalia, PowerCell, SuperGeeks } from "../../assets/img/CarrousselImages";
 import { Divider, Footer, Project } from "../../components";
 
 export function PortfolioPage() {
@@ -9,6 +9,10 @@ export function PortfolioPage() {
             <Project title="Reforma F+L" images={LV} className="lg:mt-0"/>
             <Project title="PowerCell" images={PowerCell}/>
             <Project title="SuperGeeks" images={SuperGeeks}/>
+            <Project title="Nathalia" images={Nathalia}/>
+            <Project title="Daniel e Fran" images={DanielFran}/>
+            <Project title="Approach" images={Approach}/>
+            <Project title="Farah" images={Farah}/>
 
             <Divider color="t-blue"/>
 
