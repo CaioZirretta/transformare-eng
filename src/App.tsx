@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import { Header, HomeButton } from "./components";
+import { Header, WhatsAppButton } from "./components";
 import { AboutUsPage } from "./pages/AboutUs/AboutUsPage";
 import { ContactPage } from "./pages/Contact/ContactPage";
 import { HomePage } from "./pages/Home/HomePage";
@@ -22,7 +22,7 @@ function App() {
                 <Route path="/contact" element={<ContactPage/>}/>
             </Routes>
 
-            {window.innerWidth > 1024 && <HomeButton></HomeButton>}
+            {window.innerWidth > 1024 && <WhatsAppButton></WhatsAppButton>}
         </Router>
     );
 }

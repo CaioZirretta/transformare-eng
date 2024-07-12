@@ -1,5 +1,5 @@
 export * from './Testimonial'
-export * from './HomeButton'
+export * from './WhatsAppButton'
 export * from './Divider'
 export * from './ContactInfo'
 export * from './TextContainer/TextContainer'
